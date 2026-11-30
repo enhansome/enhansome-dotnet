@@ -1,12 +1,12 @@
 # Awesome .NET! with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,431 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,973 | 🐛 103 | 📅 2026-09-02
 [![Build Status](https://github.com/quozd/awesome-dotnet/actions/workflows/awesome-bot.yml/badge.svg)](https://github.com/quozd/awesome-dotnet/actions/workflows/awesome-bot.yml)
 [![Join the chat at https://gitter.im/quozd/awesome-dotnet](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/quozd/awesome-dotnet?utm_source=badge\&utm_medium=badge\&utm_campaign=pr-badge\&utm_content=badge)
 
 A collection of awesome .NET libraries, tools, frameworks, and software.
 
-Inspired by [awesome-ruby](https://github.com/markets/awesome-ruby) ⭐ 14,191 | 🐛 14 | 📅 2026-11-17, [awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,816 | 🐛 93 | 📅 2026-10-30, [awesome-python](https://github.com/vinta/awesome-python) ⭐ 337,751 | 🐛 18 | 🌐 Python | 📅 2026-11-28, [frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) ⭐ 47,931 | 🐛 143 | 📅 2024-05-21 and [ruby-bookmarks](https://github.com/dreikanter/ruby-bookmarks) ⭐ 2,306 | 🐛 1 | 📅 2026-04-09.
+Inspired by [awesome-ruby](https://github.com/markets/awesome-ruby) ⭐ 14,192 | 🐛 14 | 📅 2026-11-17, [awesome-php](https://github.com/ziadoz/awesome-php) ⭐ 32,818 | 🐛 94 | 📅 2026-10-30, [awesome-python](https://github.com/vinta/awesome-python) ⭐ 337,996 | 🐛 19 | 🌐 Python | 📅 2026-11-28, [frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) ⭐ 47,938 | 🐛 143 | 📅 2024-05-21 and [ruby-bookmarks](https://github.com/dreikanter/ruby-bookmarks) ⭐ 2,306 | 🐛 1 | 📅 2026-04-09.
 
 Contributions are always welcome! Please take a look at the [contribution guidelines and quality standard](https://github.com/quozd/awesome-dotnet/blob/master/CONTRIBUTING.md) pages first. We accept proprietary and commercial software too.
 
@@ -137,17 +137,17 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Algorithms and Data structures
 
-* [OneOf](https://github.com/mcintyre321/OneOf) ⭐ 4,059 | 🐛 71 | 🌐 C# | 📅 2026-09-27 - OneOf provides discriminated unions for C# with exhaustive compile time matching.
+* [OneOf](https://github.com/mcintyre321/OneOf) ⭐ 4,060 | 🐛 71 | 🌐 C# | 📅 2026-09-27 - OneOf provides discriminated unions for C# with exhaustive compile time matching.
 * [Towel](https://github.com/ZacharyPatten/Towel) ⭐ 778 | 🐛 10 | 🌐 C# | 📅 2024-01-06 - data structures, algorithms, mathematics, metadata, extensions, console, measurements, and other useful stuff
 * [Algorithmia](https://github.com/SolutionsDesign/Algorithmia) ⭐ 548 | 🐛 0 | 🌐 C# | 📅 2022-08-18 - Algorithm and data-structure library for .NET 3.5 and up. Algorithmia contains sophisticated algorithms and data-structures like graphs, priority queues, command, undo-redo and more.
-* [Akade.IndexedSet](https://github.com/akade/Akade.IndexedSet) ⭐ 93 | 🐛 5 | 🌐 C# | 📅 2026-11-22 - A convenient data structure supporting efficient in-memory indexing and querying, including range queries and fuzzy string matching.
+* [Akade.IndexedSet](https://github.com/akade/Akade.IndexedSet) ⭐ 93 | 🐛 6 | 🌐 C# | 📅 2026-11-29 - A convenient data structure supporting efficient in-memory indexing and querying, including range queries and fuzzy string matching.
 
 ## API
 
 * [Ocelot](https://github.com/ThreeMammals/Ocelot) ⭐ 8,719 | 🐛 63 | 🌐 C# | 📅 2026-11-23 - .NET core API Gateway
-* [FastEndpoints](https://github.com/FastEndpoints/FastEndpoints) ⭐ 6,032 | 🐛 2 | 🌐 C# | 📅 2026-11-28 - High-performance middleground between classic ASP.NET Core API controllers and Minimal APIs. Using a REPR ([Request-Endpoint-Response](https://deviq.com/design-patterns/repr-design-pattern)) pattern, this library eliminates the boilerplate and monolithic feel of controllers by improving colocation of code.
-* [ServiceStack](https://github.com/ServiceStack/ServiceStack) ⭐ 5,502 | 🐛 35 | 🌐 C# | 📅 2026-11-26 - Thoughtfully architected, obscenely fast, thoroughly enjoyable web services for all
-* [Telegram.Bot](https://github.com/TelegramBots/Telegram.Bot) ⭐ 3,655 | 🐛 0 | 🌐 C# | 📅 2026-11-22 - .NET Client for [Telegram Bot API](https://core.telegram.org/bots/api)
+* [FastEndpoints](https://github.com/FastEndpoints/FastEndpoints) ⭐ 6,033 | 🐛 2 | 🌐 C# | 📅 2026-11-29 - High-performance middleground between classic ASP.NET Core API controllers and Minimal APIs. Using a REPR ([Request-Endpoint-Response](https://deviq.com/design-patterns/repr-design-pattern)) pattern, this library eliminates the boilerplate and monolithic feel of controllers by improving colocation of code.
+* [ServiceStack](https://github.com/ServiceStack/ServiceStack) ⭐ 5,503 | 🐛 35 | 🌐 C# | 📅 2026-11-26 - Thoughtfully architected, obscenely fast, thoroughly enjoyable web services for all
+* [Telegram.Bot](https://github.com/TelegramBots/Telegram.Bot) ⭐ 3,656 | 🐛 0 | 🌐 C# | 📅 2026-11-29 - .NET Client for [Telegram Bot API](https://core.telegram.org/bots/api)
 * [WTelegramClient](https://github.com/wiz0u/WTelegramClient) ⭐ 1,332 | 🐛 1 | 🌐 C# | 📅 2026-11-24 - Automate a user account on Telegram, using the latest version of [Telegram Client API](https://core.telegram.org/methods)
 * [Mobius: C# API for Spark](https://github.com/Microsoft/Mobius) ⚠️ Archived - Mobius adds C# language binding to Apache Spark, enabling the implementation of Spark driver code and data processing operations in C#.
 * [Wissance.WebApiTookit](https://github.com/Wissance/WebApiToolkit) ⭐ 127 | 🐛 24 | 🌐 C# | 📅 2026-07-04 - A set of libraries and classes that simplify building REST APIs and gRPC services, reducing the amount of code to be written with even one line of code for a fully functional REST controller.
@@ -158,14 +158,14 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Application Frameworks
 
-* [Runtime](https://github.com/dotnet/runtime) ⭐ 18,474 | 🐛 8,429 | 🌐 C# | 📅 2026-11-28 -  The runtime repo contains the library implementation (formerly called "CoreFX") for .NET (5+). It includes System.Collections, System.IO, System.Xml and many other components.
-* [ABP](https://github.com/abpframework/abp) ⭐ 14,473 | 🐛 302 | 🌐 C# | 📅 2026-11-27 - The next generation of the ASP.NET Boilerplate web application framework.
-* [ASP.NET Boilerplate](https://github.com/aspnetboilerplate/aspnetboilerplate) ⭐ 12,003 | 🐛 61 | 🌐 C# | 📅 2026-10-26 - A starting point for new modern ASP.NET MVC web applications with best practices and most popular tools.
-* [Mono](https://github.com/mono/mono) ⭐ 11,474 | 🐛 2,266 | 🌐 C# | 📅 2024-08-27 - Open source ECMA CLI, C#, F#, VB and .NET implementation
-* [Orleans](https://github.com/dotnet/orleans) ⭐ 10,933 | 🐛 666 | 🌐 C# | 📅 2026-11-28 - Orleans is a framework that provides a straight-forward approach to building distributed high-scale computing applications, without the need to learn and apply complex concurrency or other scaling patterns
+* [Runtime](https://github.com/dotnet/runtime) ⭐ 18,475 | 🐛 8,435 | 🌐 C# | 📅 2026-11-30 -  The runtime repo contains the library implementation (formerly called "CoreFX") for .NET (5+). It includes System.Collections, System.IO, System.Xml and many other components.
+* [ABP](https://github.com/abpframework/abp) ⭐ 14,473 | 🐛 303 | 🌐 C# | 📅 2026-11-29 - The next generation of the ASP.NET Boilerplate web application framework.
+* [ASP.NET Boilerplate](https://github.com/aspnetboilerplate/aspnetboilerplate) ⭐ 12,004 | 🐛 61 | 🌐 C# | 📅 2026-10-26 - A starting point for new modern ASP.NET MVC web applications with best practices and most popular tools.
+* [Mono](https://github.com/mono/mono) ⭐ 11,475 | 🐛 2,266 | 🌐 C# | 📅 2024-08-27 - Open source ECMA CLI, C#, F#, VB and .NET implementation
+* [Orleans](https://github.com/dotnet/orleans) ⭐ 10,933 | 🐛 666 | 🌐 C# | 📅 2026-11-29 - Orleans is a framework that provides a straight-forward approach to building distributed high-scale computing applications, without the need to learn and apply complex concurrency or other scaling patterns
 * [DotNetty](https://github.com/Azure/DotNetty) ⭐ 4,251 | 🐛 175 | 🌐 C# | 📅 2026-01-12 - DotNetty is a port of Netty, asynchronous event-driven network application framework for rapid development of maintainable high performance protocol servers & clients.
 * [AspectCore Framework](https://github.com/dotnetcore/AspectCore-Framework) ⭐ 1,764 | 🐛 4 | 🌐 C# | 📅 2026-08-11 - AspectCore Framework is an Aspect-Oriented Programming based cross platform framework for .NET Core and .NET Framework. Core support for aspect-interceptor,dependency injection integration , web applications , data validation , and more.
-* [CSLA .NET](https://github.com/MarimerLLC/csla) ⭐ 1,345 | 🐛 6 | 🌐 C# | 📅 2026-11-28 - business layer development framework <https://cslanet.com/>
+* [CSLA .NET](https://github.com/MarimerLLC/csla) ⭐ 1,344 | 🐛 0 | 🌐 C# | 📅 2026-11-29 - business layer development framework <https://cslanet.com/>
 * [Spring.Net](https://github.com/spring-projects/spring-net) ⭐ 884 | 🐛 9 | 🌐 C# | 📅 2026-11-25 - Spring.NET is an open source application framework that makes building  enterprise .NET applications easier
 * [.NET Boxed Framework](https://github.com/Dotnet-Boxed/Framework) ⭐ 724 | 🐛 32 | 🌐 C# | 📅 2026-11-14 - .NET Core Extensions and Helper NuGet packages
 * [peasy](https://github.com/peasy/Peasy.NET) ⭐ 521 | 🐛 0 | 🌐 C# | 📅 2024-01-29 - Peasy is a middle tier framework that offers an easy to use and flexible rules engine and was designed to address common challenges such as concurrency handling, transactional support, fault tolerance, threading, scalability, async and multiple client support, and easy testability, all without a huge learning curve!
@@ -178,7 +178,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 ## Application Templates
 
 * [.NET Boxed Templates](https://github.com/Dotnet-Boxed/Templates) ⭐ 3,481 | 🐛 51 | 🌐 C# | 📅 2026-11-11 - .NET project templates with batteries included, providing the minimum amount of code required to get you going faster.
-* [Serene](https://github.com/volkanceylan/Serenity) ⭐ 2,690 | 🐛 0 | 🌐 C# | 📅 2026-11-28 - Serenity is an ASP.NET MVC application platform designed to simplify and shorten development of data-centric business applications with a service-based architecture. Serene is a starter template to build Serenity applications.
+* [Serene](https://github.com/volkanceylan/Serenity) ⭐ 2,690 | 🐛 0 | 🌐 C# | 📅 2026-11-29 - Serenity is an ASP.NET MVC application platform designed to simplify and shorten development of data-centric business applications with a service-based architecture. Serene is a starter template to build Serenity applications.
 * [Template10](https://github.com/Windows-XAML/Template10) ⭐ 1,394 | 🐛 24 | 🌐 C# | 📅 2024-05-09 - Windows 10 templates with design patterns.
 * [ASP.NET Core Starter Kit](https://github.com/kriasoft/aspnet-starter-kit) ⭐ 1,164 | 🐛 45 | 🌐 JavaScript | 📅 2022-11-22 - backend: .NET Core, EF Core, C#; frontend: Babel, Webpack, React, CSS Modules
 * [Side-Waffle](https://github.com/LigerShark/side-waffle) ⭐ 650 | 🐛 35 | 🌐 JavaScript | 📅 2020-04-13 - Large collection of useful templates for Web and Desktop development.
@@ -188,25 +188,25 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Artificial Intelligence
 
-* [LLamaSharp](https://github.com/SciSharp/LLamaSharp) ⭐ 3,830 | 🐛 20 | 🌐 C# | 📅 2026-11-20 - C#/.NET Binding of llama.cpp, run LLaMA/GPT model using C# without having to compile lama.cpp.
+* [LLamaSharp](https://github.com/SciSharp/LLamaSharp) ⭐ 3,830 | 🐛 21 | 🌐 C# | 📅 2026-11-20 - C#/.NET Binding of llama.cpp, run LLaMA/GPT model using C# without having to compile lama.cpp.
 * [LlmTornado](https://github.com/lofcz/LlmTornado) ⭐ 656 | 🐛 7 | 🌐 C# | 📅 2026-11-25 - One .NET library to consume OpenAI, Anthropic, Cohere, Google, Azure, Groq, and self-hosed APIs.
 
 ## Assembly Manipulation
 
-* [Fody](https://github.com/Fody/Fody) ⭐ 4,544 | 🐛 4 | 🌐 C# | 📅 2026-11-26 - Extensible tool for weaving .NET assemblies.
+* [Fody](https://github.com/Fody/Fody) ⭐ 4,545 | 🐛 5 | 🌐 C# | 📅 2026-11-29 - Extensible tool for weaving .NET assemblies.
 * [Mono.Cecil](https://github.com/jbevain/cecil) ⭐ 3,013 | 🐛 117 | 🌐 C# | 📅 2026-11-12 - Cecil is a library to generate and inspect programs and libraries in the ECMA CIL form.
 * [ILRepack](https://github.com/gluck/il-repack) ⭐ 1,376 | 🐛 30 | 🌐 C# | 📅 2026-09-01 - Open-source alternative to ILMerge.
 
 ## Assets
 
-* [Bundle Transformer](https://github.com/Taritsyn/BundleTransformer) ⭐ 143 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-21 - Modular extension for [Microsoft ASP.NET Web Optimization Framework](https://www.nuget.org/packages/Microsoft.AspNet.Web.Optimization). Its modules supports LESS, Sass, CoffeeScript, TypeScript, Mustache, Handlebars, Autoprefixer along with a bunch of different JS and CSS minifiers.
+* [Bundle Transformer](https://github.com/Taritsyn/BundleTransformer) ⭐ 143 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-29 - Modular extension for [Microsoft ASP.NET Web Optimization Framework](https://www.nuget.org/packages/Microsoft.AspNet.Web.Optimization). Its modules supports LESS, Sass, CoffeeScript, TypeScript, Mustache, Handlebars, Autoprefixer along with a bunch of different JS and CSS minifiers.
 
 ## Authentication and Authorization
 
-* [ASP.NET Core Identity](https://github.com/dotnet/aspnetcore/) ⭐ 38,550 | 🐛 4,556 | 🌐 C# | 📅 2026-11-28 - New membership system for ASP.NET applications
-* [openiddict](https://github.com/openiddict/openiddict-core) ⭐ 5,310 | 🐛 8 | 🌐 C# | 📅 2026-11-16 - Flexible and versatile OAuth 2.0/OpenID Connect stack for .NET
+* [ASP.NET Core Identity](https://github.com/dotnet/aspnetcore/) ⭐ 38,553 | 🐛 4,560 | 🌐 C# | 📅 2026-11-29 - New membership system for ASP.NET applications
+* [openiddict](https://github.com/openiddict/openiddict-core) ⭐ 5,311 | 🐛 8 | 🌐 C# | 📅 2026-11-29 - Flexible and versatile OAuth 2.0/OpenID Connect stack for .NET
 * [ASP.NET SAML](https://github.com/jitbit/AspNetSaml) ⭐ 416 | 🐛 4 | 🌐 C# | 📅 2026-10-27 - SAML authentication support for ASP.NET apps
-* [Abblix OIDC Server](https://github.com/Abblix/Oidc.Server) ⭐ 116 | 🐛 5 | 🌐 C# | 📅 2026-11-28 - A fully certified OpenID Connect server library for .NET by the OpenID Foundation, providing comprehensive support for OAuth2 and OpenID Connect across all profiles. **\[$]\[Free for non-commercial use]**
+* [Abblix OIDC Server](https://github.com/Abblix/Oidc.Server) ⭐ 116 | 🐛 5 | 🌐 C# | 📅 2026-11-29 - A fully certified OpenID Connect server library for .NET by the OpenID Foundation, providing comprehensive support for OAuth2 and OpenID Connect across all profiles. **\[$]\[Free for non-commercial use]**
 * [Logibit Hawk](https://github.com/logibit/logibit.hawk/) ⭐ 36 | 🐛 2 | 🌐 F# | 📅 2018-05-15 - A F# [Hawk](https://github.com/outmoded/hawk) ⚠️ Archived authentication library
 * [Logto](https://github.com/logto-io/csharp) ⭐ 13 | 🐛 9 | 🌐 C# | 📅 2024-11-26 - An IAM infrastructure for modern apps and SaaS products, supporting OIDC, OAuth 2.0 and SAML for authentication and authorization **\[$]\[Free for OSS]**
 * [IdentityModel](https://github.com/IdentityModel) - Helper library for identity & access control in .NET 4.5 and MVC4/Web API.
@@ -221,8 +221,8 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Blazor
 
-* [MudBlazor](https://github.com/MudBlazor/MudBlazor) ⭐ 10,678 | 🐛 578 | 🌐 C# | 📅 2026-11-28 - A Material Design framework for Blazor, allowing .NET developers to quickly build web apps, with extensive documentation and examples.
-* [ant-design-blazor](https://github.com/ant-design-blazor/ant-design-blazor) ⭐ 6,186 | 🐛 338 | 🌐 C# | 📅 2026-11-28 - A set of enterprise-class UI components based on Ant Design and Blazor WebAssembly.
+* [MudBlazor](https://github.com/MudBlazor/MudBlazor) ⭐ 10,676 | 🐛 584 | 🌐 C# | 📅 2026-11-28 - A Material Design framework for Blazor, allowing .NET developers to quickly build web apps, with extensive documentation and examples.
+* [ant-design-blazor](https://github.com/ant-design-blazor/ant-design-blazor) ⭐ 6,185 | 🐛 338 | 🌐 C# | 📅 2026-11-28 - A set of enterprise-class UI components based on Ant Design and Blazor WebAssembly.
 * [BootstrapBlazor](https://github.com/dotnetcore/BootstrapBlazor) ⭐ 4,977 | 🐛 3 | 🌐 C# | 📅 2026-11-27 - A set of enterprise-class UI components based on Bootstrap and Blazor. -  **NOTE**: This is not affiliated with Microsoft or .NET
 * [Megabit.Blazorise](https://github.com/Megabit/Blazorise) ⭐ 3,537 | 🐛 17 | 🌐 C# | 📅 2026-11-27 - Blazorise is a component library built on top of Blazor and CSS frameworks like Bootstrap, Bulma and Material. Very easy to use.
 * [MASA.Blazor](https://github.com/BlazorComponent/MASA.Blazor) ⭐ 1,329 | 🐛 44 | 🌐 C# | 📅 2026-11-06 - A set of enterprise-class UI components based on Material Design and Blazor WebAssembly.
@@ -230,7 +230,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Blockchain
 
-* [Nethermind](https://github.com/NethermindEth/nethermind) ⭐ 1,633 | 🐛 220 | 🌐 C# | 📅 2026-11-28 - full Ethereum client in .NET Core
+* [Nethermind](https://github.com/NethermindEth/nethermind) ⭐ 1,633 | 🐛 240 | 🌐 C# | 📅 2026-11-30 - full Ethereum client in .NET Core
 
 ## Build Automation
 
@@ -241,7 +241,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 * [FAKE](https://github.com/fsharp/FAKE) ⭐ 1,328 | 🐛 61 | 🌐 F# | 📅 2026-11-07 - F# Make, a cross-platform build automation system
 * [FlubuCore](https://github.com/dotnetcore/FlubuCore) ⭐ 936 | 🐛 32 | 🌐 C# | 📅 2026-03-25 -  A cross platform build and deployment automation system for building projects and executing deployment scripts using C# code. - **NOTE**: This is not affiliated with Microsoft or .NET
 * [Invoke-Build](https://github.com/nightroman/Invoke-Build) ⭐ 724 | 🐛 0 | 🌐 PowerShell | 📅 2026-01-28 - PowerShell build and test automation tool inspired by Psake.
-* [ModularPipelines](https://github.com/thomhurst/ModularPipelines) ⭐ 563 | 🐛 9 | 🌐 C# | 📅 2026-11-28 - Write your pipelines in C#
+* [ModularPipelines](https://github.com/thomhurst/ModularPipelines) ⭐ 563 | 🐛 9 | 🌐 C# | 📅 2026-11-29 - Write your pipelines in C#
 * [Nake](https://github.com/yevhen/Nake) ⭐ 242 | 🐛 12 | 🌐 C# | 📅 2025-12-15 - Magic script-based C# task runner
 
 ## Business Intelligence
@@ -251,14 +251,14 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Caching
 
-* [FusionCache](https://github.com/jodydonetti/ZiggyCreatures.FusionCache) ⭐ 3,960 | 🐛 37 | 🌐 C# | 📅 2026-11-21 - An easy to use, high performance and robust cache with an optional distributed 2nd layer and some advanced features, like a fail-safe mechanism and advanced timeouts management
-* [Akavache](https://github.com/reactiveui/Akavache) ⭐ 2,548 | 🐛 2 | 🌐 C# | 📅 2026-11-28 - An asynchronous, persistent key-value store
-* [CacheManager](https://github.com/MichaCo/CacheManager) ⭐ 2,421 | 🐛 12 | 🌐 C# | 📅 2026-11-02 - A common interface and abstraction layer for caching.
+* [FusionCache](https://github.com/jodydonetti/ZiggyCreatures.FusionCache) ⭐ 3,960 | 🐛 34 | 🌐 C# | 📅 2026-11-29 - An easy to use, high performance and robust cache with an optional distributed 2nd layer and some advanced features, like a fail-safe mechanism and advanced timeouts management
+* [Akavache](https://github.com/reactiveui/Akavache) ⭐ 2,548 | 🐛 2 | 🌐 C# | 📅 2026-11-29 - An asynchronous, persistent key-value store
+* [CacheManager](https://github.com/MichaCo/CacheManager) ⭐ 2,420 | 🐛 12 | 🌐 C# | 📅 2026-11-02 - A common interface and abstraction layer for caching.
 * [Foundatio](https://github.com/FoundatioFx/Foundatio#caching) ⭐ 2,103 | 🐛 26 | 🌐 C# | 📅 2026-11-25 - A common interface with in memory, Redis and hybrid implementations.
 * [EasyCaching](https://github.com/dotnetcore/EasyCaching) ⭐ 2,095 | 🐛 51 | 🌐 C# | 📅 2025-03-17 - A caching library that contains basic and some advanced usages of caching which can help handle caching more easier! -  **NOTE**: This is not affiliated with Microsoft or .NET
 * [CacheCow](https://github.com/aliostad/CacheCow) ⭐ 864 | 🐛 11 | 🌐 C# | 📅 2024-06-22 - An ASP.NET Web API HTTP caching implementation both on client and server
 * [Cache Tower](https://github.com/TurnerSoftware/CacheTower) ⭐ 628 | 🐛 38 | 🌐 C# | 📅 2026-11-27 - An efficient multi-layered caching system for .NET (In-Memory, Redis, Database, File etc)
-* [BitFaster.Caching](https://github.com/bitfaster/BitFaster.Caching) ⭐ 607 | 🐛 25 | 🌐 C# | 📅 2026-11-28 - Thread-safe in-memory caches optimized for very high concurrent throughput, near optimal hit rate and low latency.
+* [BitFaster.Caching](https://github.com/bitfaster/BitFaster.Caching) ⭐ 607 | 🐛 24 | 🌐 C# | 📅 2026-11-29 - Thread-safe in-memory caches optimized for very high concurrent throughput, near optimal hit rate and low latency.
 * [FastCache](https://github.com/jitbit/FastCache) ⭐ 206 | 🐛 0 | 🌐 C# | 📅 2026-09-23 - 10X faster alternative to `MemoryCache` for .NET
 
 ## Calendar
@@ -271,11 +271,11 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## CLI
 
-* [spectre.console](https://github.com/spectresystems/spectre.console) ⭐ 11,724 | 🐛 160 | 🌐 C# | 📅 2026-11-22 - A library that makes it easier to create beautiful console applications.
-* [Gui.cs](https://github.com/migueldeicaza/gui.cs) ⭐ 11,323 | 🐛 55 | 🌐 C# | 📅 2026-11-26 - Terminal UI toolkit for .NET.
+* [spectre.console](https://github.com/spectresystems/spectre.console) ⭐ 11,726 | 🐛 160 | 🌐 C# | 📅 2026-11-22 - A library that makes it easier to create beautiful console applications.
+* [Gui.cs](https://github.com/migueldeicaza/gui.cs) ⭐ 11,324 | 🐛 49 | 🌐 C# | 📅 2026-11-29 - Terminal UI toolkit for .NET.
 * [CliWrap](https://github.com/Tyrrrz/CliWrap) ⭐ 5,017 | 🐛 8 | 🌐 C# | 📅 2026-11-28 - Wrapper for command line interfaces.
-* [Command Line Parser](https://github.com/commandlineparser/commandline) ⭐ 4,815 | 🐛 322 | 🌐 C# | 📅 2024-02-29 - The Command Line Parser Library offers to CLR applications a clean and concise API for manipulating command-line arguments and related tasks
-* [CommandLineUtils](https://github.com/natemcmaster/CommandLineUtils) ⭐ 2,268 | 🐛 9 | 🌐 C# | 📅 2026-07-01 - This is a fork of Microsoft.Extensions.CommandLineUtils, which is no longer under active development.
+* [Command Line Parser](https://github.com/commandlineparser/commandline) ⭐ 4,814 | 🐛 322 | 🌐 C# | 📅 2024-02-29 - The Command Line Parser Library offers to CLR applications a clean and concise API for manipulating command-line arguments and related tasks
+* [CommandLineUtils](https://github.com/natemcmaster/CommandLineUtils) ⭐ 2,269 | 🐛 9 | 🌐 C# | 📅 2026-07-01 - This is a fork of Microsoft.Extensions.CommandLineUtils, which is no longer under active development.
 * [CliFx](https://github.com/Tyrrrz/CliFx) ⭐ 1,619 | 🐛 3 | 🌐 C# | 📅 2026-11-28 - Declarative framework for building command line interfaces.
 * [CommandDotNet](https://github.com/bilal-fazlani/commanddotnet) ⭐ 612 | 🐛 23 | 🌐 C# | 📅 2025-11-24 - Model your console app using C# in a composable manner. Define commands with methods. Define subcommands with properties or nested classes. Extensible parsing and command execution.
 * [Power Args](https://github.com/adamabdelhamed/PowerArgs) ⭐ 580 | 🐛 20 | 🌐 C# | 📅 2026-10-22 - PowerArgs converts command-line arguments into .NET objects that are easy to program against. It also provides a ton of optional capabilities such as argument validation, auto generated usage, tab completion, and plenty of extensibility
@@ -285,15 +285,15 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## CLR
 
-* [Runtime](https://github.com/dotnet/runtime) ⭐ 18,474 | 🐛 8,429 | 🌐 C# | 📅 2026-11-28 - Mono and CoreCLR .NET runtimes, as well as the standard library and some higher level components like `System.Linq` and `System.Text.Json`.
+* [Runtime](https://github.com/dotnet/runtime) ⭐ 18,475 | 🐛 8,435 | 🌐 C# | 📅 2026-11-30 - Mono and CoreCLR .NET runtimes, as well as the standard library and some higher level components like `System.Linq` and `System.Text.Json`.
 
 ## CMS
 
-* [Umbraco](https://github.com/umbraco/Umbraco-CMS) ⭐ 5,290 | 🐛 580 | 🌐 C# | 📅 2026-11-28 - Umbraco is a free open source Content Management System built on the ASP.NET platform
-* [Squidex](https://github.com/Squidex/squidex) ⭐ 2,518 | 🐛 5 | 🌐 C# | 📅 2026-11-28 ![GitHub stars](https://img.shields.io/github/stars/Squidex/squidex?style=flat-square\&cacheSeconds=604800) ![GitHub stars](https://img.shields.io/github/last-commit/Squidex/squidex?style=flat-square\&cacheSeconds=86400) - Open source headless CMS and content management hub.  <https://squidex.io>
+* [Umbraco](https://github.com/umbraco/Umbraco-CMS) ⭐ 5,291 | 🐛 582 | 🌐 C# | 📅 2026-11-28 - Umbraco is a free open source Content Management System built on the ASP.NET platform
+* [Squidex](https://github.com/Squidex/squidex) ⭐ 2,518 | 🐛 6 | 🌐 C# | 📅 2026-11-29 ![GitHub stars](https://img.shields.io/github/stars/Squidex/squidex?style=flat-square\&cacheSeconds=604800) ![GitHub stars](https://img.shields.io/github/last-commit/Squidex/squidex?style=flat-square\&cacheSeconds=86400) - Open source headless CMS and content management hub.  <https://squidex.io>
 * [Orchard ](https://github.com/OrchardCMS/Orchard) ⭐ 2,425 | 🐛 1,835 | 🌐 C# | 📅 2026-10-22 - Free, open source, community-focused project aimed at delivering applications and reusable components on the ASP.NET platform
 * [Piranha CMS](https://github.com/PiranhaCMS/piranha.core) ⭐ 2,198 | 🐛 102 | 🌐 C# | 📅 2026-10-27 - Piranha is the fun, fast and lightweight .NET framework for developing cms-based web applications with an extra bite. It's built on ASP.NET MVC and Web Pages and is fully compatible with both Visual Studio and WebMatrix. <https://piranhacms.org>
-* [FluentCMS](https://github.com/fluentcms/FluentCMS) ⭐ 567 | 🐛 14 | 🌐 C# | 📅 2026-11-28 - FluentCMS is open source AI Driven ASP.NET Core Blazor Content Management System (CMS)
+* [FluentCMS](https://github.com/fluentcms/FluentCMS) ⭐ 567 | 🐛 20 | 🌐 C# | 📅 2026-11-29 - FluentCMS is open source AI Driven ASP.NET Core Blazor Content Management System (CMS)
 * [fluent-cms](https://github.com/fluent-cms/fluent-cms) ⭐ 269 | 🐛 5 | 🌐 C# | 📅 2026-11-26 - RESTful CRUD (Create, Read, Update, Delete) APIs, Admin Panel web pages,a GraphQL-style query designer and a WYSIWYG web page designer, all fully configurable without writing code.
 * [Composite C1](https://github.com/Orckestra/C1-CMS-Foundation) ⭐ 263 | 🐛 254 | 🌐 C# | 📅 2026-09-11 - A web CMS that focus on UX and adaptability
 * [mojoPortal ](https://github.com/i7media/mojoportal) ⭐ 213 | 🐛 80 | 🌐 C# | 📅 2026-11-23 - MojoPortal is an extensible, cross database, mobile friendly, web content management system (CMS) and web application framework written in C# ASP.NET
@@ -318,14 +318,14 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Compilers, Transpilers and Languages
 
-* [Roslyn](https://github.com/dotnet/roslyn) ⭐ 20,800 | 🐛 6,829 | 🌐 C# | 📅 2026-11-28 - The .NET Compiler Platform ("Roslyn") provides open-source C# and Visual Basic compilers with rich code analysis APIs. It enables building code analysis tools with the same APIs that are used by Visual Studio.
-* [Lib.Harmony](https://github.com/pardeike/Harmony) ⭐ 6,751 | 🐛 15 | 🌐 C# | 📅 2026-11-27 - A library for patching, replacing, and decorating .NET and Mono methods during runtime, mainly used for game modding.
-* [P](https://github.com/p-org/P) ⭐ 3,748 | 🐛 38 | 🌐 C# | 📅 2026-11-27 - P is a language for asynchronous event-driven programming.
-* [Fable](https://github.com/fable-compiler/Fable) ⭐ 3,171 | 🐛 163 | 🌐 F# | 📅 2026-11-28 - F# to JavaScript, TypeScript, JSX, Python, Dart, and Rust transpiler
-* [Iron Python](https://github.com/IronLanguages/ironpython3) ⭐ 2,762 | 🐛 257 | 🌐 C# | 📅 2026-11-27 - A Python 3 implementation that is integrated with the .NET framework.
+* [Roslyn](https://github.com/dotnet/roslyn) ⭐ 20,802 | 🐛 6,838 | 🌐 C# | 📅 2026-11-29 - The .NET Compiler Platform ("Roslyn") provides open-source C# and Visual Basic compilers with rich code analysis APIs. It enables building code analysis tools with the same APIs that are used by Visual Studio.
+* [Lib.Harmony](https://github.com/pardeike/Harmony) ⭐ 6,752 | 🐛 15 | 🌐 C# | 📅 2026-11-27 - A library for patching, replacing, and decorating .NET and Mono methods during runtime, mainly used for game modding.
+* [P](https://github.com/p-org/P) ⭐ 3,749 | 🐛 37 | 🌐 C# | 📅 2026-11-29 - P is a language for asynchronous event-driven programming.
+* [Fable](https://github.com/fable-compiler/Fable) ⭐ 3,171 | 🐛 168 | 🌐 F# | 📅 2026-11-29 - F# to JavaScript, TypeScript, JSX, Python, Dart, and Rust transpiler
+* [Iron Python](https://github.com/IronLanguages/ironpython3) ⭐ 2,762 | 🐛 256 | 🌐 C# | 📅 2026-11-29 - A Python 3 implementation that is integrated with the .NET framework.
 * [PeachPie](https://github.com/peachpiecompiler/peachpie) ⭐ 2,489 | 🐛 97 | 🌐 C# | 📅 2026-11-05 - PeachPie is a PHP compiler and runtime for .NET and .NET Core, which allows entire PHP applications to run on the modern, secure and performant .NET and .NET Core platforms.
 * [F#](https://github.com/fsharp/fsharp/) ⚠️ Archived - The F# programming language empowers everyone to write succinct, robust, and performant code
-* [Rust](https://github.com/FractalFir/rustc_codegen_clr) ⭐ 2,063 | 🐛 18 | 🌐 Rust | 📅 2025-10-14 - Experimental Rust compiler for .NET.
+* [Rust](https://github.com/FractalFir/rustc_codegen_clr) ⭐ 2,064 | 🐛 18 | 🌐 Rust | 📅 2025-10-14 - Experimental Rust compiler for .NET.
 * [ClojureCLR](https://github.com/clojure/clojure-clr) ⭐ 1,664 | 🐛 0 | 🌐 C# | 📅 2026-11-17 - A port of Clojure to the CLR in C#
 * [Lua-C#](https://github.com/nuskey8/Lua-CSharp) ⭐ 890 | 🐛 33 | 🌐 C# | 📅 2026-11-12 - A Lua implementation on .NET in C#
 * [dotnet-repl](https://github.com/jonsequitur/dotnet-repl) ⭐ 842 | 🐛 34 | 🌐 C# | 📅 2026-06-30 - A polyglot REPL built on .NET Interactive
@@ -346,7 +346,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Configuration
 
-* [AgileConfig](https://github.com/dotnetcore/AgileConfig) ⭐ 1,627 | 🐛 36 | 🌐 C# | 📅 2026-11-28 - AgileConfig is a lightweight configuration center that helps you manage all your application's configurations through website. -  **NOTE**: This is not affiliated with Microsoft or .NET
+* [AgileConfig](https://github.com/dotnetcore/AgileConfig) ⭐ 1,627 | 🐛 36 | 🌐 C# | 📅 2026-11-29 - AgileConfig is a lightweight configuration center that helps you manage all your application's configurations through website. -  **NOTE**: This is not affiliated with Microsoft or .NET
 
 ## Continuous Integration
 
@@ -358,7 +358,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 * [SecurityDriven.Inferno](https://github.com/sdrapkin/SecurityDriven.Inferno) ⭐ 584 | 🐛 6 | 🌐 C# | 📅 2026-10-31 - .NET crypto library. Professionally audited.
 * [Pkcs11Interop](https://github.com/Pkcs11Interop/Pkcs11Interop) ⭐ 308 | 🐛 16 | 🌐 C# | 📅 2025-02-02 - Managed .NET wrapper for unmanaged PKCS#11 libraries that provide access to the cryptographic hardware
-* [Paseto.Core](https://github.com/daviddesmet/paseto-dotnet) ⭐ 156 | 🐛 10 | 🌐 C# | 📅 2026-11-26 - A Paseto (Platform-Agnostic Security Tokens) implementation for .NET
+* [Paseto.Core](https://github.com/daviddesmet/paseto-dotnet) ⭐ 157 | 🐛 10 | 🌐 C# | 📅 2026-11-26 - A Paseto (Platform-Agnostic Security Tokens) implementation for .NET
 * [CryptoNet](https://github.com/maythamfahmi/CryptoNet) ⭐ 105 | 🐛 3 | 🌐 C# | 📅 2025-12-08 - .NET simple crypto library. Native c#.
 * [NaCl.Core](https://github.com/daviddesmet/NaCl.Core) ⭐ 81 | 🐛 6 | 🌐 C# | 📅 2026-11-25 - A managed-only cryptography library for .NET which provides modern cryptographic primitives.
 * [BouncyCastle](https://bouncycastle.org/) - Together with the .Net System.Security.Cryptography, the reference implementation for cryptographic algorithms on the CLR.
@@ -375,23 +375,23 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 * [LiteDB](https://github.com/mbdavid/LiteDB) ⭐ 9,497 | 🐛 191 | 🌐 C# | 📅 2026-11-10 - A .NET NoSQL Document Store in a single data file - <https://www.litedb.org>
 * [Event Store](https://github.com/EventStore/EventStore) ⭐ 5,891 | 🐛 149 | 🌐 C# | 📅 2026-11-27 - The open-source, functional database with Complex Event Processing in JavaScript
 * [Ignite](https://github.com/apache/ignite) ⭐ 5,088 | 🐛 925 | 🌐 Java | 📅 2026-11-26 - Distributed in-memory platform: document database with SQL and LINQ support; distributed computations; distributed services and events.
-* [RavenDB](https://github.com/ravendb/ravendb) ⭐ 4,024 | 🐛 72 | 🌐 C# | 📅 2026-11-28 - A LINQ-enabled document database for .NET
-* [Marten](https://github.com/JasperFx/marten) ⭐ 3,471 | 🐛 11 | 🌐 C# | 📅 2026-11-24 - PostgreSQL as a document database and event store for .NET applications
+* [RavenDB](https://github.com/ravendb/ravendb) ⭐ 4,024 | 🐛 73 | 🌐 C# | 📅 2026-11-28 - A LINQ-enabled document database for .NET
+* [Marten](https://github.com/JasperFx/marten) ⭐ 3,471 | 🐛 11 | 🌐 C# | 📅 2026-11-29 - PostgreSQL as a document database and event store for .NET applications
 * [Yessql](https://github.com/sebastienros/yessql) ⭐ 1,365 | 🐛 149 | 🌐 C# | 📅 2026-11-27 - A .NET document database working on any RDBMS
 * [Realm Xamarin](https://github.com/realm/realm-dotnet) ⭐ 1,325 | 🐛 165 | 🌐 C# | 📅 2026-01-21 - A fast, easy-to-use alternative to SQLite & ORMs - <https://realm.io/docs/dotnet/latest/>
 * [DBreeze](https://github.com/hhblaze/DBreeze) ⭐ 583 | 🐛 1 | 🌐 C# | 📅 2026-11-11 - DBreeze Database is an open-source embedded Key-Value store
-* [ZoneTree](https://github.com/koculu/ZoneTree) ⭐ 512 | 🐛 0 | 🌐 C# | 📅 2026-11-22 - Persistent, high-performance, transactional, and ACID-compliant ordered key-value database for .NET.
+* [ZoneTree](https://github.com/koculu/ZoneTree) ⭐ 513 | 🐛 0 | 🌐 C# | 📅 2026-11-22 - Persistent, high-performance, transactional, and ACID-compliant ordered key-value database for .NET.
 * [JsonFlatFileDataStore](https://github.com/ttu/json-flatfile-datastore) ⭐ 478 | 🐛 19 | 🌐 C# | 📅 2026-08-31 - Simple JSON flat file data store with support for typed and dynamic data
 * [Streamstone](https://github.com/yevhen/Streamstone) ⭐ 401 | 🐛 23 | 🌐 C# | 📅 2026-09-24 - Event store for Azure Table Storage
 * [RocksDB](https://github.com/curiosity-ai/rocksdb-sharp) ⭐ 219 | 🐛 23 | 🌐 C# | 📅 2026-11-02 - C# binding for Facebook's RocksDB Key-Value store + native builds for Windows, macOS and Linux
 
 ## Database Drivers
 
-* [ServiceStack Redis](https://github.com/ServiceStack/ServiceStack) ⭐ 5,502 | 🐛 35 | 🌐 C# | 📅 2026-11-26 - .NET's leading C# Redis client
-* [StackExchange Redis](https://github.com/ServiceStack/ServiceStack) ⭐ 5,502 | 🐛 35 | 🌐 C# | 📅 2026-11-26 - General purpose Redis client from StackExchange
+* [ServiceStack Redis](https://github.com/ServiceStack/ServiceStack) ⭐ 5,503 | 🐛 35 | 🌐 C# | 📅 2026-11-26 - .NET's leading C# Redis client
+* [StackExchange Redis](https://github.com/ServiceStack/ServiceStack) ⭐ 5,503 | 🐛 35 | 🌐 C# | 📅 2026-11-26 - General purpose Redis client from StackExchange
 * [Npgsql](https://github.com/npgsql/Npgsql) ⭐ 3,769 | 🐛 279 | 🌐 C# | 📅 2026-11-26 - .NET data provider for PostgreSQL
 * [MongoDB](https://github.com/mongodb/mongo-csharp-driver) ⭐ 3,248 | 🐛 25 | 🌐 C# | 📅 2026-11-27 - Official MongoDB C# driver
-* [DuckDB.NET](https://github.com/Giorgi/DuckDB.NET) ⭐ 730 | 🐛 15 | 🌐 C# | 📅 2026-11-26 - .NET data provider for DuckDB
+* [DuckDB.NET](https://github.com/Giorgi/DuckDB.NET) ⭐ 730 | 🐛 15 | 🌐 C# | 📅 2026-11-29 - .NET data provider for DuckDB
 * [Cassandra](https://github.com/datastax/csharp-driver) ⭐ 669 | 🐛 12 | 🌐 C# | 📅 2026-09-24 - DataStax .NET driver for Apache Cassandra
 * [Couchbase](https://github.com/couchbase/couchbase-net-client) ⭐ 284 | 🐛 6 | 🌐 C# | 📅 2026-11-27 - Official Couchbase .NET client library, based on the Enyim memcached client
 * [Rqlite-dotnet](https://github.com/rqlite/rqlite-dotnet) ⭐ 37 | 🐛 3 | 🌐 C# | 📅 2026-11-27 - .NET client for rqlite (distributed relational DB based on SQLite)
@@ -407,7 +407,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 ## Decompilation
 
 * [dnSpy](https://github.com/0xd4d/dnSpy) ⚠️ Archived - open-source .NET assembly browser, editor, decompiler and debugger
-* [dnSpyEx](https://github.com/dnSpyEx/dnSpy) ⭐ 11,563 | 🐛 148 | 🌐 C# | 📅 2026-11-21 - Unofficial revival of dnSpy
+* [dnSpyEx](https://github.com/dnSpyEx/dnSpy) ⭐ 11,573 | 🐛 148 | 🌐 C# | 📅 2026-11-21 - Unofficial revival of dnSpy
 * [ILSpy](https://ilspy.net/) - ILSpy is the open-source .NET assembly browser and decompiler
 * [dotPeek](https://www.jetbrains.com/decompiler/) - Free-of-charge standalone tool based on ReSharper's bundled decompiler. It can reliably decompile any .NET assembly into equivalent C# or IL code. It can create Visual Studio solutions based on the original binary files in a straight-forward way. **\[Proprietary]** **\[Free]**
 
@@ -421,13 +421,13 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Desktop
 
-* [Sucrose Wallpaper Engine](https://github.com/Taiizor/Sucrose) ⭐ 1,633 | 🐛 14 | 🌐 C# | 📅 2026-11-28 - Sucrose is a versatile wallpaper engine that brings life to your desktop with a wide range of interactive wallpapers.
+* [Sucrose Wallpaper Engine](https://github.com/Taiizor/Sucrose) ⭐ 1,631 | 🐛 15 | 🌐 C# | 📅 2026-11-30 - Sucrose is a versatile wallpaper engine that brings life to your desktop with a wide range of interactive wallpapers.
 
 ## Distributed Computing
 
-* [Orleans](https://github.com/dotnet/orleans) ⭐ 10,933 | 🐛 666 | 🌐 C# | 📅 2026-11-28 - Orleans is a framework that provides a straight-forward approach to building distributed high-scale computing applications, without the need to learn and apply complex concurrency or other scaling patterns. It was created by Microsoft Research.
-* [Akka.net](https://github.com/akkadotnet/akka.net) ⭐ 5,097 | 🐛 453 | 🌐 C# | 📅 2026-11-25 - Akka.NET is a port of the popular Java/Scala framework Akka to .NET. This is a community-driven port and is not affiliated with Typesafe who makes the original Java/Scala version.
-* [.NEXT Raft](https://github.com/dotnet/dotNext) ⭐ 1,968 | 🐛 0 | 🌐 C# | 📅 2026-11-28 - Raft implementation for .NET and ASP.NET Core that allows to build clustered microservices powered by distributed consensus and replication
+* [Orleans](https://github.com/dotnet/orleans) ⭐ 10,933 | 🐛 666 | 🌐 C# | 📅 2026-11-29 - Orleans is a framework that provides a straight-forward approach to building distributed high-scale computing applications, without the need to learn and apply complex concurrency or other scaling patterns. It was created by Microsoft Research.
+* [Akka.net](https://github.com/akkadotnet/akka.net) ⭐ 5,096 | 🐛 453 | 🌐 C# | 📅 2026-11-25 - Akka.NET is a port of the popular Java/Scala framework Akka to .NET. This is a community-driven port and is not affiliated with Typesafe who makes the original Java/Scala version.
+* [.NEXT Raft](https://github.com/dotnet/dotNext) ⭐ 1,970 | 🐛 0 | 🌐 C# | 📅 2026-11-29 - Raft implementation for .NET and ASP.NET Core that allows to build clustered microservices powered by distributed consensus and replication
 * [protoactor-dotnet](https://github.com/AsynkronIT/protoactor-dotnet) ⭐ 1,895 | 🐛 24 | 🌐 C# | 📅 2026-03-13 - Proto Actor - Ultra fast distributed actors for Golang and C#
 * [Orleankka](https://github.com/OrleansContrib/Orleankka) ⭐ 506 | 🐛 3 | 🌐 C# | 📅 2025-12-15 - Orleankka is a functional API for Microsoft Orleans framework. It is highly suitable for scenarios where having composable, uniform communication interface is preferable, such as: CQRS, event-sourcing, re-routing, FSM, etc. Additional API available for F# called Orleankka.FSharp.
 * [Zebus](https://github.com/Abc-Arbitrage/Zebus) ⭐ 333 | 🐛 9 | 🌐 C# | 📅 2026-11-23 - Zebus is a lightweight, highly versatile, peer-to-peer service bus, built with CQRS principles in mind. It allows applications to communicate with each other in a fast and easy manner. Most of the complexity is hidden in the library and you can focus on writing code that matters to you, not debugging messaging code. A very fundamental base for any distributed application.
@@ -446,13 +446,13 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## E-Commerce and Payments
 
-* [NopCommerce](https://github.com/nopSolutions/nopCommerce) ⭐ 10,191 | 🐛 183 | 🌐 C# | 📅 2026-11-27 - nopCommerce. Free open-source e-commerce shopping cart (ASP.NET Core)
-* [ServiceStack.Stripe](https://github.com/ServiceStack/ServiceStack) ⭐ 5,502 | 🐛 35 | 🌐 C# | 📅 2026-11-26 - Typed .NET clients for stripe.com REST APIs
+* [NopCommerce](https://github.com/nopSolutions/nopCommerce) ⭐ 10,191 | 🐛 185 | 🌐 C# | 📅 2026-11-27 - nopCommerce. Free open-source e-commerce shopping cart (ASP.NET Core)
+* [ServiceStack.Stripe](https://github.com/ServiceStack/ServiceStack) ⭐ 5,503 | 🐛 35 | 🌐 C# | 📅 2026-11-26 - Typed .NET clients for stripe.com REST APIs
 * [SimplCommerce](https://github.com/simplcommerce/simplcommerce) ⭐ 4,408 | 🐛 177 | 🌐 C# | 📅 2026-11-19 - Super simple ecommerce system built on .NET Core. Simple to use and easy to customize. Thanks to .NET Core, you can run the SimplCommerce on Windows, Linux. With various RDBMS: Microsoft SQL Server, PostgreSQL, MySQL
 * [SmartStoreNET](https://github.com/smartstore/Smartstore) ⭐ 1,745 | 🐛 495 | 🌐 C# | 📅 2026-11-27 - Free ASP.NET Core MVC e-commerce Shopping Cart Solution
-* [Stripe.Net](https://github.com/stripe/stripe-dotnet) ⭐ 1,533 | 🐛 18 | 🌐 C# | 📅 2026-11-28 - Stripe.net is a full service .NET API for <https://stripe.com/>
-* [GrandNode](https://github.com/grandnode/grandnode2) ⭐ 1,341 | 🐛 29 | 🌐 C# | 📅 2026-11-28 - Headless, multi-vendor, multi-tenant, the most advanced open source e-commerce platform based on .NET Core 5.0 and MongoDB.
-* [Virto Commerce](https://github.com/VirtoCommerce/vc-platform) ⭐ 1,315 | 🐛 19 | 🌐 C# | 📅 2026-11-28 - Virto Commerce is the second generation release and is the only enterprise level e-commerce product fully available under Open Source license. Virto Commerce is based on .NET 4.5 with extensive use of MVC, IoC, EF, Azure, AngularJS and many other cutting edge technologies. It can be deployed in Microsoft Cloud (Azure), Amazon Web Services (AWS) and on-premise. <https://virtocommerce.com>
+* [Stripe.Net](https://github.com/stripe/stripe-dotnet) ⭐ 1,533 | 🐛 18 | 🌐 C# | 📅 2026-11-29 - Stripe.net is a full service .NET API for <https://stripe.com/>
+* [GrandNode](https://github.com/grandnode/grandnode2) ⭐ 1,341 | 🐛 20 | 🌐 C# | 📅 2026-11-29 - Headless, multi-vendor, multi-tenant, the most advanced open source e-commerce platform based on .NET Core 5.0 and MongoDB.
+* [Virto Commerce](https://github.com/VirtoCommerce/vc-platform) ⭐ 1,315 | 🐛 18 | 🌐 C# | 📅 2026-11-29 - Virto Commerce is the second generation release and is the only enterprise level e-commerce product fully available under Open Source license. Virto Commerce is based on .NET 4.5 with extensive use of MVC, IoC, EF, Azure, AngularJS and many other cutting edge technologies. It can be deployed in Microsoft Cloud (Azure), Amazon Web Services (AWS) and on-premise. <https://virtocommerce.com>
 * [Adyen](https://github.com/Adyen/adyen-dotnet-api-library) ⭐ 129 | 🐛 35 | 🌐 C# | 📅 2026-11-25 - The official Adyen Payment API Library for .NET
 
 ## Emulators
@@ -461,7 +461,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Environment Management
 
-* [Dotnet CLI](https://github.com/dotnet/sdk) ⭐ 3,252 | 🐛 2,487 | 🌐 C# | 📅 2026-11-28 - The cross-platform .NET Core command-line toolchain utility.
+* [Dotnet CLI](https://github.com/dotnet/sdk) ⭐ 3,253 | 🐛 2,492 | 🌐 C# | 📅 2026-11-29 - The cross-platform .NET Core command-line toolchain utility.
 
 ## ETL
 
@@ -470,8 +470,8 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Event aggregator and messenger
 
-* [MediatR](https://github.com/jbogard/MediatR) ⭐ 11,852 | 🐛 0 | 🌐 C# | 📅 2026-11-12 - Simple, unambitious mediator implementation in .NET
-* [EventFlow](https://github.com/eventflow/EventFlow) ⭐ 2,565 | 🐛 13 | 🌐 C# | 📅 2026-10-04 - EventFlow is an Async/await first CQRS and Event Sourcing DDD framework for .NET
+* [MediatR](https://github.com/jbogard/MediatR) ⭐ 11,851 | 🐛 0 | 🌐 C# | 📅 2026-11-12 - Simple, unambitious mediator implementation in .NET
+* [EventFlow](https://github.com/eventflow/EventFlow) ⭐ 2,566 | 🐛 13 | 🌐 C# | 📅 2026-10-04 - EventFlow is an Async/await first CQRS and Event Sourcing DDD framework for .NET
 * [Mediator.Net](https://github.com/mayuanyang/Mediator.Net) ⭐ 535 | 🐛 11 | 🌐 C# | 📅 2026-05-11 - A simple mediator for .NET for sending command, publishing event and request response with pipelines supported
 * [LiteBus](https://github.com/litenova/LiteBus) ⭐ 241 | 🐛 2 | 🌐 C# | 📅 2026-11-28 -An easy-to-use and ambitious in-process mediator providing the foundation to implement Command Query Separation (CQS)
 
@@ -490,20 +490,20 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Functional programming
 
-* [language-ext](https://github.com/louthy/language-ext) ⭐ 7,086 | 🐛 19 | 🌐 C# | 📅 2026-10-09 - This library uses and abuses the features of C# 6+ to provide a functional 'Base class library', that, if you squint, can look like extensions to the language itself. It also includes an 'Erlang like' process system (actors) that can optionally persist messages and state to Redis (note you can use it without Redis for in-app messaging). The process system additionally supports Rx streams of messages and state allowing for a complete system of reactive events and message dispatch.
+* [language-ext](https://github.com/louthy/language-ext) ⭐ 7,085 | 🐛 19 | 🌐 C# | 📅 2026-10-09 - This library uses and abuses the features of C# 6+ to provide a functional 'Base class library', that, if you squint, can look like extensions to the language itself. It also includes an 'Erlang like' process system (actors) that can optionally persist messages and state to Redis (note you can use it without Redis for in-app messaging). The process system additionally supports Rx streams of messages and state allowing for a complete system of reactive events and message dispatch.
 * [MoreLinq](https://github.com/MoreLinq/MoreLinq) ⭐ 3,832 | 🐛 109 | 🌐 C# | 📅 2025-11-25 - Provides extra methods to LINQ to Objects.
 
 ## Game
 
-* [MonoGame](https://github.com/MonoGame/MonoGame) ⭐ 14,682 | 🐛 785 | 🌐 C# | 📅 2026-11-28 - One framework for creating powerful cross-platform games
+* [MonoGame](https://github.com/MonoGame/MonoGame) ⭐ 14,685 | 🐛 786 | 🌐 C# | 📅 2026-11-28 - One framework for creating powerful cross-platform games
 * [FNA](https://github.com/FNA-XNA/FNA) ⭐ 3,070 | 🐛 82 | 🌐 C# | 📅 2026-11-26 - FNA is an XNA4 reimplementation that focuses solely on developing a fully accurate XNA4 runtime for the desktop
-* [BEPUphysics](https://github.com/bepu/bepuphysics2) ⭐ 2,987 | 🐛 79 | 🌐 C# | 📅 2026-10-11 - BEPUphysics is a pure C# 3D physics library
+* [BEPUphysics](https://github.com/bepu/bepuphysics2) ⭐ 2,989 | 🐛 79 | 🌐 C# | 📅 2026-10-11 - BEPUphysics is a pure C# 3D physics library
 * [Nez](https://github.com/prime31/Nez) ⭐ 2,093 | 🐛 51 | 🌐 C# | 📅 2026-10-25 - Nez is a free 2D-focused framework that works with MonoGame and FNA
-* [osu!framework](https://github.com/ppy/osu-framework) ⭐ 2,044 | 🐛 469 | 🌐 C# | 📅 2026-11-24 - A 2D application/game written with amazing games in mind.
+* [osu!framework](https://github.com/ppy/osu-framework) ⭐ 2,045 | 🐛 469 | 🌐 C# | 📅 2026-11-24 - A 2D application/game written with amazing games in mind.
 * [Duality](https://github.com/AdamsLair/duality) ⚠️ Archived - Duality is a 2D game development framework. Focused on modularity, comes with a visual editor.
 * [DotRecast](https://github.com/ikpil/DotRecast) ⭐ 969 | 🐛 18 | 🌐 C# | 📅 2026-10-03 - A port of Recast & Detour, navigation mesh toolset for games, Unity3D, servers, C#
 * [Foster](https://github.com/FosterFramework/Foster) ⭐ 899 | 🐛 3 | 🌐 C# | 📅 2026-11-23 - Foster is a small cross-platform 2D game framework in C#.
-* [Friflo.Engine.ECS](https://github.com/friflo/Friflo.Engine.ECS) ⭐ 824 | 🐛 46 | 🌐 C# | 📅 2026-10-31 -  High-performance C# ECS with simple API. Supports .NET, WASM/WebAssembly, Native AOT, Unity, Godot, MonoGame, ...
+* [Friflo.Engine.ECS](https://github.com/friflo/Friflo.Engine.ECS) ⭐ 826 | 🐛 46 | 🌐 C# | 📅 2026-10-31 -  High-performance C# ECS with simple API. Supports .NET, WASM/WebAssembly, Native AOT, Unity, Godot, MonoGame, ...
 * [Box2D.NET](https://github.com/ikpil/Box2D.NET) ⭐ 226 | 🐛 10 | 🌐 C# | 📅 2026-10-01 - A C# port of Box2D, a 2D physics engine for games, servers, and Unity3D
 * [Stride Game Engine](https://stride3d.net/) - Stride Game Engine is a 2D/3D cross-platform game engine featuring a scene editor, particles, physically based rendering (PBR), scripting, and much more
 * [Wave Engine](https://waveengine.net/Engine) - Wave engine is a free C# component-based modern game engine which allows you to create cross-platform games supporting Kinect, Oculus Rift, Vuforia, Cardboard, Leap Motion and much more. **\[Free]\[Proprietary]**
@@ -518,20 +518,20 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Git Tools
 
-* [Git Credential Manager](https://github.com/git-ecosystem/git-credential-manager) ⭐ 9,486 | 🐛 159 | 🌐 C# | 📅 2026-11-25 - Helps solving issues of credentials
-* [GitExtensions](https://github.com/gitextensions/gitextensions) ⭐ 8,640 | 🐛 566 | 🌐 C# | 📅 2026-11-26 - GitExtensions is a shell extension, a Visual Studio 2008/2010/2012/2013 plugin and a standalone Git repository tool. <https://gitextensions.github.io/>
-* [posh-git](https://github.com/dahlbyk/posh-git) ⭐ 8,282 | 🐛 119 | 🌐 PowerShell | 📅 2024-09-02 - A PowerShell environment for Git
-* [LibGit2Sharp](https://github.com/libgit2/libgit2sharp) ⭐ 3,475 | 🐛 463 | 🌐 C# | 📅 2026-07-23 - LibGit2Sharp brings all the might and speed of libgit2, a native Git implementation, to the managed world of .NET and Mono.
-* [GitVersion](https://github.com/GitTools/GitVersion) ⭐ 3,149 | 🐛 21 | 🌐 C# | 📅 2026-11-28 - Generate a Semantic Version Number based on the state of your Git repository
+* [Git Credential Manager](https://github.com/git-ecosystem/git-credential-manager) ⭐ 9,487 | 🐛 159 | 🌐 C# | 📅 2026-11-25 - Helps solving issues of credentials
+* [GitExtensions](https://github.com/gitextensions/gitextensions) ⭐ 8,640 | 🐛 560 | 🌐 C# | 📅 2026-11-29 - GitExtensions is a shell extension, a Visual Studio 2008/2010/2012/2013 plugin and a standalone Git repository tool. <https://gitextensions.github.io/>
+* [posh-git](https://github.com/dahlbyk/posh-git) ⭐ 8,282 | 🐛 118 | 🌐 PowerShell | 📅 2024-09-02 - A PowerShell environment for Git
+* [LibGit2Sharp](https://github.com/libgit2/libgit2sharp) ⭐ 3,474 | 🐛 463 | 🌐 C# | 📅 2026-07-23 - LibGit2Sharp brings all the might and speed of libgit2, a native Git implementation, to the managed world of .NET and Mono.
+* [GitVersion](https://github.com/GitTools/GitVersion) ⭐ 3,148 | 🐛 21 | 🌐 C# | 📅 2026-11-29 - Generate a Semantic Version Number based on the state of your Git repository
 * [Husky.Net](https://github.com/alirezanet/Husky.Net) ⭐ 865 | 🐛 14 | 🌐 C# | 📅 2026-11-22 - Git hooks made easy with Husky.Net internal task runner, You can use it to lint your commit messages, run tests, lint code, etc... when you commit or push. supports C# scripts, gitflow hooks, Multiple file states (staged, lastCommit, glob)
 
 ## Graphics
 
-* [LiveCharts2](https://github.com/beto-rodriguez/LiveCharts2) ⭐ 5,510 | 🐛 55 | 🌐 C# | 📅 2026-11-28 - Simple, flexible, interactive & powerful charts, maps, and gauges for .Net. LiveCharts2 supports WPF, WinForms, Xamarin, Avalonia, WinUI, UWP.
-* [Silk.NET](https://github.com/dotnet/Silk.NET) ⭐ 5,264 | 🐛 105 | 🌐 C# | 📅 2026-11-28 - A cross-platform, high-performance, low-level .NET Standard wrapper for many advanced APIs such as OpenGL, OpenCL, OpenAL, OpenXR, Assimp, GLFW, as well as many others. In addition to wrapping over Native APIs, it also comes with its own Windowing and Input abstraction. This makes game and application development with Silk.NET a breeze, and has pretty much everything a 3D application developer would need.
+* [LiveCharts2](https://github.com/beto-rodriguez/LiveCharts2) ⭐ 5,511 | 🐛 55 | 🌐 C# | 📅 2026-11-29 - Simple, flexible, interactive & powerful charts, maps, and gauges for .Net. LiveCharts2 supports WPF, WinForms, Xamarin, Avalonia, WinUI, UWP.
+* [Silk.NET](https://github.com/dotnet/Silk.NET) ⭐ 5,264 | 🐛 106 | 🌐 C# | 📅 2026-11-29 - A cross-platform, high-performance, low-level .NET Standard wrapper for many advanced APIs such as OpenGL, OpenCL, OpenAL, OpenXR, Assimp, GLFW, as well as many others. In addition to wrapping over Native APIs, it also comes with its own Windowing and Input abstraction. This makes game and application development with Silk.NET a breeze, and has pretty much everything a 3D application developer would need.
 * [OpenTK](https://github.com/opentk/opentk) ⭐ 3,546 | 🐛 57 | 🌐 C# | 📅 2026-11-24 - The Open Toolkit is an advanced, low-level C# library that wraps OpenGL, OpenCL and OpenAL
 * [Veldrid](https://github.com/mellinoe/veldrid) ⭐ 2,713 | 🐛 160 | 🌐 C# | 📅 2026-03-17 - A low-level, portable graphics and compute library for .NET
-* [Helix Toolkit](https://github.com/helix-toolkit/helix-toolkit) ⭐ 2,300 | 🐛 316 | 🌐 C# | 📅 2026-11-12 - Helix Toolkit is a collection of 3D components for .NET
+* [Helix Toolkit](https://github.com/helix-toolkit/helix-toolkit) ⭐ 2,300 | 🐛 315 | 🌐 C# | 📅 2026-11-29 - Helix Toolkit is a collection of 3D components for .NET
 * [VectSharp](https://github.com/arklumpus/VectSharp) ⭐ 314 | 🐛 6 | 🌐 C# | 📅 2025-11-15 - .NET library to create vector graphics and text, and then export it to PDF, SVG and raster image formats.
 * [Oxyplot](https://github.com/oxyplot/) - OxyPlot is a cross-platform plotting library for .NET
 * [Aspose.Drawing](https://products.aspose.com/drawing/net) - Fully managed, cross-platform, complete 2D graphic library for drawing text, geometries, and images, with System.Drawing compatible API. **\[$]**
@@ -541,7 +541,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 ## GraphQL
 
 * [GraphQL.NET](https://github.com/graphql-dotnet/graphql-dotnet) ⭐ 5,983 | 🐛 115 | 🌐 C# | 📅 2026-11-28 - Implementation of [Facebook's GraphQL](https://github.com/graphql/graphql-spec) ⭐ 14,596 | 🐛 198 | 🌐 HTML | 📅 2026-11-24 in .Net
-* [HotChocolate](https://github.com/ChilliCream/hotchocolate) ⭐ 5,769 | 🐛 499 | 🌐 C# | 📅 2026-11-28 - GraphQL server compatible to all GraphQL compliant clients like Strawberry Shake, Relay, Apollo Client, and various other clients and tools.
+* [HotChocolate](https://github.com/ChilliCream/hotchocolate) ⭐ 5,772 | 🐛 511 | 🌐 C# | 📅 2026-11-29 - GraphQL server compatible to all GraphQL compliant clients like Strawberry Shake, Relay, Apollo Client, and various other clients and tools.
 * [EntityGraphQL](https://github.com/EntityGraphQL/EntityGraphQL) ⭐ 464 | 🐛 10 | 🌐 C# | 📅 2026-11-23 - library to build a GraphQL API on top of data model with the extensibility to easily bring multiple data sources together in the single GraphQL schema (EF is not a requirement - any ORM working with LinqProvider or an in-memory object will work).
 * [ZeroQL](https://github.com/byme8/ZeroQL) ⭐ 323 | 🐛 14 | 🌐 C# | 📅 2026-08-04 - high-performance C#-friendly GraphQL client. It supports Linq-like syntax. It doesn't require Reflection.Emit or expressions. As a result, the runtime provides performance very close to a raw HTTP call.
 
@@ -549,10 +549,10 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ### GUI - Framework
 
-* [Avalonia](https://github.com/AvaloniaUI/Avalonia) ⭐ 31,890 | 🐛 2,045 | 🌐 C# | 📅 2026-11-28 - A multi-platform .NET UI framework (formerly known as Perspex).
-* [Windows UI Library](https://github.com/microsoft/microsoft-ui-xaml) ⭐ 8,645 | 🐛 2,521 | 🌐 C++ | 📅 2026-11-28 - The Windows UI Library (WinUI) provides official native Microsoft UI controls and features for Windows UWP apps.
+* [Avalonia](https://github.com/AvaloniaUI/Avalonia) ⭐ 31,898 | 🐛 2,047 | 🌐 C# | 📅 2026-11-28 - A multi-platform .NET UI framework (formerly known as Perspex).
+* [Windows UI Library](https://github.com/microsoft/microsoft-ui-xaml) ⭐ 8,649 | 🐛 2,525 | 🌐 C++ | 📅 2026-11-30 - The Windows UI Library (WinUI) provides official native Microsoft UI controls and features for Windows UWP apps.
 * [Xamarin.Forms](https://github.com/xamarin/Xamarin.Forms) ⚠️ Archived - Build native UIs for iOS, Android and Windows from a single, shared C# codebase.
-* [Eto.Forms](https://github.com/picoe/Eto) ⭐ 3,988 | 🐛 345 | 🌐 C# | 📅 2026-11-27 - Cross-platform GUI framework for desktop and mobile applications in .NET and Mono
+* [Eto.Forms](https://github.com/picoe/Eto) ⭐ 3,988 | 🐛 344 | 🌐 C# | 📅 2026-11-27 - Cross-platform GUI framework for desktop and mobile applications in .NET and Mono
 * [Qml.Net](https://github.com/qmlnet/qmlnet) ⭐ 1,415 | 🐛 52 | 🌐 C# | 📅 2022-12-08 - A cross-platform Qml/.NET integration for Mono/.NET/.NET Core
 * [photino.NET](https://github.com/tryphotino/photino.NET) ⭐ 1,360 | 🐛 44 | 🌐 C# | 📅 2026-03-26 - Photino is a lightweight open-source framework for building native, cross-platform desktop applications with Web UI technology.
 * [Neutronium](https://github.com/NeutroniumCore/Neutronium) ⭐ 1,349 | 🐛 89 | 🌐 C# | 📅 2023-01-03 - Build .NET desktop applications using HTML, CSS, javascript and MVVM bindings such as with WPF.
@@ -565,8 +565,8 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ### GUI - Themed Control Toolkits
 
-* [MahApps.Metro](https://github.com/MahApps/MahApps.Metro) ⭐ 9,839 | 🐛 6 | 🌐 C# | 📅 2026-11-02 - Toolkit for creating Metro-styled WPF apps
-* [HandyControl](https://github.com/HandyOrg/HandyControl) ⭐ 7,235 | 🐛 329 | 🌐 C# | 📅 2026-10-15 - Contains some simple and commonly used WPF controls
+* [MahApps.Metro](https://github.com/MahApps/MahApps.Metro) ⭐ 9,841 | 🐛 6 | 🌐 C# | 📅 2026-11-02 - Toolkit for creating Metro-styled WPF apps
+* [HandyControl](https://github.com/HandyOrg/HandyControl) ⭐ 7,236 | 🐛 329 | 🌐 C# | 📅 2026-10-15 - Contains some simple and commonly used WPF controls
 * [UWP Community Toolkit](https://github.com/windows-toolkit/WindowsCommunityToolkit) ⚠️ Archived - The UWP Community Toolkit is a collection of helper functions, custom controls, and app services. It simplifies and demonstrates common developer tasks building UWP apps for Windows 10.
 * [MaterialSkin](https://github.com/IgnaceMaes/MaterialSkin) ⭐ 3,046 | 🐛 149 | 🌐 C# | 📅 2024-07-15 - Theming .NET WinForms, C# or VB.Net, to Google's Material Design principles.
 * [Modern UI for WPF - MUI](https://github.com/firstfloorsoftware/mui) ⚠️ Archived - Set of controls and styles to convert WPF applications into a great looking Modern UI apps.
@@ -585,7 +585,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## HTML and CSS
 
-* [AngleSharp](https://github.com/AngleSharp/AngleSharp) ⭐ 5,549 | 🐛 11 | 🌐 C# | 📅 2026-11-28 - Complete HTML5 DOM and CSS3 OM construction
+* [AngleSharp](https://github.com/AngleSharp/AngleSharp) ⭐ 5,549 | 🐛 12 | 🌐 C# | 📅 2026-11-28 - Complete HTML5 DOM and CSS3 OM construction
 * [dotless](https://github.com/dotless/dotless) ⭐ 694 | 🐛 86 | 🌐 C# | 📅 2026-05-22 - .NET port of the Ruby Less CSS lib <http://www.dotlesscss.org>
 * [ExCSS](https://github.com/TylerBrinks/ExCSS) ⭐ 379 | 🐛 5 | 🌐 C# | 📅 2026-11-18 - CSS3 parser library for C#
 * [LibSass Host](https://github.com/Taritsyn/LibSassHost) ⭐ 88 | 🐛 2 | 🌐 C++ | 📅 2026-02-03 - .NET wrapper around the [libSass](https://sass-lang.com/libsass) library with the ability to support a virtual file system
@@ -593,10 +593,10 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## HTTP
 
-* [RestSharp](https://github.com/restsharp/RestSharp) ⭐ 9,805 | 🐛 27 | 🌐 C# | 📅 2026-11-26 - Simple REST and HTTP API client for .NET
-* [Refit](https://github.com/reactiveui/refit) ⭐ 9,591 | 🐛 1 | 🌐 C# | 📅 2026-11-28 - The automatic type-safe REST library for Xamarin and .NET
+* [RestSharp](https://github.com/restsharp/RestSharp) ⭐ 9,806 | 🐛 27 | 🌐 C# | 📅 2026-11-26 - Simple REST and HTTP API client for .NET
+* [Refit](https://github.com/reactiveui/refit) ⭐ 9,591 | 🐛 3 | 🌐 C# | 📅 2026-11-30 - The automatic type-safe REST library for Xamarin and .NET
 * [WebApiClient](https://github.com/dotnetcore/WebApiClient) ⭐ 2,129 | 🐛 15 | 🌐 C# | 📅 2026-07-17 An open source project based on the HttpClient. You only need to define the c# interface and modify the related features to invoke the client library of the remote http interface asynchronously.
-* [Fluxzy.Core](https://github.com/haga-rak/fluxzy.core) ⭐ 379 | 🐛 6 | 🌐 C# | 📅 2026-11-26 - A fully managed and fully streamed Man-On-The-Middle library to intercept, record and alter HTTP/1.1, H2, websocket traffic over plain or secure channels.
+* [Fluxzy.Core](https://github.com/haga-rak/fluxzy.core) ⭐ 380 | 🐛 6 | 🌐 C# | 📅 2026-11-26 - A fully managed and fully streamed Man-On-The-Middle library to intercept, record and alter HTTP/1.1, H2, websocket traffic over plain or secure channels.
 * [Apizr](https://github.com/Respawnsive/Apizr) ⭐ 173 | 🐛 6 | 🌐 C# | 📅 2026-10-21 Refit based web api client, but resilient (retry, connectivity, cache, auth, log, priority, etc...).
 * [NotoriousClient](https://github.com/Notorious-Coding/Notorious-Client) ⭐ 11 | 🐛 1 | 🌐 C# | 📅 2026-11-21 – Strongly-typed, extensible HTTP client with fluent request builder, streaming & multipart. Built on .NET's HttpRequestMessage.
 * [Flurl](https://flurl.dev) - Fluent, portable, testable REST/HTTP client library
@@ -617,10 +617,10 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 * [ImageSharp](https://github.com/SixLabors/ImageSharp) ⭐ 8,058 | 🐛 17 | 🌐 C# | 📅 2026-11-26 - Fully managed cross-platform library for processing of image files.
 * [OpenCvSharp](https://github.com/shimat/opencvsharp/) ⭐ 6,130 | 🐛 10 | 🌐 C# | 📅 2026-11-27 - Cross platform wrapper of OpenCV for .NET Framework.
-* [Magick.NET](https://github.com/dlemstra/Magick.NET) ⭐ 4,001 | 🐛 47 | 🌐 C# | 📅 2026-11-27 - .NET wrapper for the ImageMagick library.
+* [Magick.NET](https://github.com/dlemstra/Magick.NET) ⭐ 4,002 | 🐛 47 | 🌐 C# | 📅 2026-11-29 - .NET wrapper for the ImageMagick library.
 * [MetadataExtractor](https://github.com/drewnoakes/metadata-extractor-dotnet) ⭐ 1,084 | 🐛 66 | 🌐 C# | 📅 2026-10-28 - Extracts Exif, IPTC, XMP, ICC and other metadata from image files.
-* [MagicScaler](https://github.com/saucecontrol/PhotoSauce) ⭐ 743 | 🐛 30 | 🌐 C# | 📅 2026-10-28 - High-performance image processing pipeline for .NET, focused on making complex imaging tasks simple.
-* [PixelViewer](https://github.com/carina-studio/PixelViewer) ⭐ 417 | 🐛 8 | 🌐 C# | 📅 2026-11-28 - Cross-platform (Windows/macOS/Linux) image viewer which supports reading raw Luminance/YUV/RGB/ARGB/Bayer pixels data from file and rendering it. 10/16-bit YUV and viewing image frame sequence are also supported (v1.99+).
+* [MagicScaler](https://github.com/saucecontrol/PhotoSauce) ⭐ 744 | 🐛 30 | 🌐 C# | 📅 2026-10-28 - High-performance image processing pipeline for .NET, focused on making complex imaging tasks simple.
+* [PixelViewer](https://github.com/carina-studio/PixelViewer) ⭐ 417 | 🐛 8 | 🌐 C# | 📅 2026-11-29 - Cross-platform (Windows/macOS/Linux) image viewer which supports reading raw Luminance/YUV/RGB/ARGB/Bayer pixels data from file and rendering it. 10/16-bit YUV and viewing image frame sequence are also supported (v1.99+).
 * [Colourful](https://github.com/tompazourek/Colourful) ⭐ 298 | 🐛 37 | 🌐 C# | 📅 2025-05-07 - Open source .NET library for working with color spaces.
 * [Unicolour](https://github.com/waacton/Unicolour) ⭐ 138 | 🐛 4 | 🌐 C# | 📅 2026-11-23 - Colour conversion, interpolation, and comparison for .NET.
 * [ImageWizard](https://github.com/usercode/ImageWizard) ⭐ 82 | 🐛 0 | 🌐 C# | 📅 2026-11-11 - Image processing webservice based on ASP.NET Core and ImageSharp / SkiaSharp / SvgNet / DocNET
@@ -630,9 +630,9 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Install tools
 
-* [Chocolatey](https://github.com/chocolatey/choco) ⭐ 11,578 | 🐛 533 | 🌐 C# | 📅 2026-11-20 - like `yum` or `apt-get`, but for Windows.
-* [Squirrel](https://github.com/squirrel/squirrel.windows) ⭐ 7,993 | 🐛 423 | 🌐 C++ | 📅 2024-07-24 - Squirrel is both a set of tools and a library, to completely manage both installation and updating your desktop Windows application.
-* [Wix Toolset](https://github.com/wixtoolset/wix) ⭐ 1,183 | 🐛 17 | 🌐 C# | 📅 2026-11-28 - The most powerful set of tools available to create your Windows installation experience
+* [Chocolatey](https://github.com/chocolatey/choco) ⭐ 11,581 | 🐛 533 | 🌐 C# | 📅 2026-11-20 - like `yum` or `apt-get`, but for Windows.
+* [Squirrel](https://github.com/squirrel/squirrel.windows) ⭐ 7,992 | 🐛 423 | 🌐 C++ | 📅 2024-07-24 - Squirrel is both a set of tools and a library, to completely manage both installation and updating your desktop Windows application.
+* [Wix Toolset](https://github.com/wixtoolset/wix) ⭐ 1,184 | 🐛 16 | 🌐 C# | 📅 2026-11-29 - The most powerful set of tools available to create your Windows installation experience
 * [Onova](https://github.com/Tyrrrz/Onova) ⭐ 564 | 🐛 0 | 🌐 C# | 📅 2026-11-28 - An unopinionated auto-update framework for desktop applications.
 
 ## Interactive programming
@@ -646,20 +646,20 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Interoperability
 
-* [pythonnet](https://github.com/pythonnet/pythonnet) ⭐ 5,545 | 🐛 161 | 🌐 C# | 📅 2026-11-16 - Python and .NET interop framework
-* [CppSharp](https://github.com/mono/CppSharp) ⭐ 3,410 | 🐛 349 | 🌐 C# | 📅 2026-11-10 - Tools to surface C++ APIs to C#
+* [pythonnet](https://github.com/pythonnet/pythonnet) ⭐ 5,544 | 🐛 161 | 🌐 C# | 📅 2026-11-16 - Python and .NET interop framework
+* [CppSharp](https://github.com/mono/CppSharp) ⭐ 3,411 | 🐛 349 | 🌐 C# | 📅 2026-11-10 - Tools to surface C++ APIs to C#
 * [pinvoke](https://github.com/dotnet/pinvoke) ⚠️ Archived - A library containing P/Invoke code for latest Windows OS.
 * [Pyrolite](https://github.com/irmen/Pyrolite) ⚠️ Archived - This library allows your Java or .NET program to interface very easily with
   the Python world. It uses the Pyro protocol to call methods on remote objects.
 
 ## IoC
 
-* [Microsoft.Extensions.DependencyInjection](https://github.com/dotnet/runtime/tree/main/src/libraries/Microsoft.Extensions.DependencyInjection) ⭐ 18,474 | 🐛 8,429 | 🌐 C# | 📅 2026-11-28 - The default IoC container for NET applications.
-* [Autofac](https://github.com/autofac/Autofac) ⭐ 4,658 | 🐛 9 | 🌐 C# | 📅 2026-11-28 - An addictive .NET IoC container
+* [Microsoft.Extensions.DependencyInjection](https://github.com/dotnet/runtime/tree/main/src/libraries/Microsoft.Extensions.DependencyInjection) ⭐ 18,475 | 🐛 8,435 | 🌐 C# | 📅 2026-11-30 - The default IoC container for NET applications.
+* [Autofac](https://github.com/autofac/Autofac) ⭐ 4,658 | 🐛 10 | 🌐 C# | 📅 2026-11-29 - An addictive .NET IoC container
 * [Scrutor](https://github.com/khellang/Scrutor) ⭐ 4,357 | 🐛 42 | 🌐 C# | 📅 2026-01-23 - Assembly scanning extensions for Microsoft.Extensions.DependencyInjection.
-* [Ninject](https://github.com/ninject/ninject) ⭐ 2,666 | 🐛 90 | 🌐 C# | 📅 2024-06-14 - The ninja of .NET dependency injectors
+* [Ninject](https://github.com/ninject/ninject) ⭐ 2,665 | 🐛 90 | 🌐 C# | 📅 2024-06-14 - The ninja of .NET dependency injectors
 * [Simple Injector](https://github.com/simpleinjector/SimpleInjector) ⭐ 1,262 | 🐛 41 | 🌐 C# | 📅 2026-11-15 - Simple Injector is an easy-to-use Dependency Injection (DI) library for .NET 4+ that supports Silverlight 4+, Windows Phone 8, Windows 8 including Universal apps and Mono.
-* [DryIoc](https://github.com/dadhi/DryIoc) ⭐ 1,138 | 🐛 31 | 🌐 C# | 📅 2026-11-25 - Simple, fast all fully featured IoC container.
+* [DryIoc](https://github.com/dadhi/DryIoc) ⭐ 1,138 | 🐛 25 | 🌐 C# | 📅 2026-11-29 - Simple, fast all fully featured IoC container.
 * [Spring.Net](https://github.com/spring-projects/spring-net) ⭐ 884 | 🐛 9 | 🌐 C# | 📅 2026-11-25 - Spring.NET is an open source application framework that makes building  enterprise .NET applications easier
 * [LightInject](https://github.com/seesharper/LightInject) ⭐ 635 | 🐛 102 | 🌐 C# | 📅 2026-09-30 - A ultra lightweight IoC container
 * [VS MEF](https://github.com/Microsoft/vs-mef) ⭐ 470 | 🐛 8 | 🌐 C# | 📅 2026-11-25 - Managed Extensibility Framework (MEF) implementation used by Visual Studio.
@@ -669,25 +669,25 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 ## JavaScript Engines
 
 * [Edge.js](https://github.com/tjanczuk/edge) ⭐ 5,427 | 🐛 15 | 🌐 C++ | 📅 2024-11-14 - Run .NET and Node.js code in-process on Windows, macOS, and Linux
-* [Jint](https://github.com/sebastienros/jint) ⭐ 4,757 | 🐛 16 | 🌐 C# | 📅 2026-11-28 - JavaScript interpreter for .NET which provides full ECMA 5.1 compliance and can run on any .NET platform.
+* [Jint](https://github.com/sebastienros/jint) ⭐ 4,757 | 🐛 16 | 🌐 C# | 📅 2026-11-29 - JavaScript interpreter for .NET which provides full ECMA 5.1 compliance and can run on any .NET platform.
 * [ClearScript](https://github.com/Microsoft/ClearScript) ⭐ 2,044 | 🐛 22 | 🌐 C# | 📅 2026-11-11 - A library that makes it easy to add scripting to your .NET applications. It currently supports JavaScript (via V8 and JScript) and VBScript.
 * [Jurassic](https://github.com/paulbartrum/jurassic) ⭐ 952 | 🐛 65 | 🌐 C# | 📅 2025-02-04 - A implementation of the ECMAScript language and runtime. It aims to provide the best performing and most standards-compliant implementation of JavaScript for .NET.
-* [YantraJS](https://github.com/yantrajs/yantra) ⭐ 261 | 🐛 17 | 🌐 JavaScript | 📅 2026-11-13 - JavaScript Runtime (Similar to NodeJS) for .NET Standard, compiles JavaScript to IL, support for many ES6 features, generators, CommonJS modules, CSX modules and expression compiler.
+* [YantraJS](https://github.com/yantrajs/yantra) ⭐ 261 | 🐛 17 | 🌐 JavaScript | 📅 2026-11-29 - JavaScript Runtime (Similar to NodeJS) for .NET Standard, compiles JavaScript to IL, support for many ES6 features, generators, CommonJS modules, CSX modules and expression compiler.
 
 ## Logging
 
-* [Serilog](https://github.com/serilog/serilog) ⭐ 8,063 | 🐛 31 | 🌐 C# | 📅 2026-10-23 - A no-nonsense logging library for the NoSQL era. Combines the best of traditional and structured diagnostic logging in an easy-to-use package.
-* [NLog](https://github.com/nlog/NLog/) ⭐ 6,550 | 🐛 68 | 🌐 C# | 📅 2026-11-28 - NLog - Advanced .NET and Silverlight logging
+* [Serilog](https://github.com/serilog/serilog) ⭐ 8,061 | 🐛 34 | 🌐 C# | 📅 2026-11-29 - A no-nonsense logging library for the NoSQL era. Combines the best of traditional and structured diagnostic logging in an easy-to-use package.
+* [NLog](https://github.com/nlog/NLog/) ⭐ 6,550 | 🐛 68 | 🌐 C# | 📅 2026-11-29 - NLog - Advanced .NET and Silverlight logging
 * [Foundatio](https://github.com/FoundatioFx/Foundatio#logging) ⭐ 2,103 | 🐛 26 | 🌐 C# | 📅 2026-11-25 - A fluent logging API that can be used to log messages throughout your application.
 * [StackExchange.Exceptional](https://github.com/NickCraver/StackExchange.Exceptional) ⭐ 855 | 🐛 19 | 🌐 C# | 📅 2024-11-30 - Error handler used for the Stack Exchange network
-* [Sentry](https://github.com/getsentry/sentry-dotnet) ⭐ 775 | 🐛 243 | 🌐 C# | 📅 2026-11-27 - .NET SDK for [Sentry](https://sentry.io/welcome/) Open-source error tracking that helps developers monitor and fix crashes in real time..
+* [Sentry](https://github.com/getsentry/sentry-dotnet) ⭐ 775 | 🐛 244 | 🌐 C# | 📅 2026-11-29 - .NET SDK for [Sentry](https://sentry.io/welcome/) Open-source error tracking that helps developers monitor and fix crashes in real time..
 * [ULogViewer](https://github.com/carina-studio/ULogViewer) ⭐ 599 | 🐛 22 | 🌐 C# | 📅 2026-11-26 - Cross-Platform (Windows/macOS/Linux) Universal Log Viewer which supports reading and parsing various type of logs. You can also define your own profile to parse and show logs.
 * [Exceptionless](https://github.com/exceptionless/Exceptionless.Net) ⭐ 571 | 🐛 20 | 🌐 C# | 📅 2026-11-28 - Exceptionless .NET Client
 * [Logary](https://github.com/logary/logary) ⭐ 530 | 🐛 71 | 🌐 F# | 📅 2023-05-18 - Logary is a high performance, multi-target logging, metric, tracing and health-check library for Mono and .NET. .NET's answer to DropWizard. Supports many targets, built for micro-services.
 * [ZeroLog](https://github.com/Abc-Arbitrage/ZeroLog) ⭐ 444 | 🐛 1 | 🌐 C# | 📅 2026-11-17 - ZeroLog is a zero-allocation .NET logging library. It provides basic logging capabilities to be used in latency-sensitive applications, where garbage collections are undesirable.
 * [Elmah MVC](https://github.com/alexbeletsky/elmah-mvc) ⭐ 259 | 🐛 33 | 🌐 C# | 📅 2024-07-11 - Elmah for MVC
 * [AutoLoggerMessage](https://github.com/stbychkov/AutoLoggerMessage) ⭐ 121 | 🐛 1 | 🌐 C# | 📅 2026-07-12 - A source generator that automatically migrates all logging calls to high-performant `LoggerMessage` version.
-* [Logazmic](https://github.com/ihtfw/Logazmic) ⭐ 63 | 🐛 4 | 🌐 C# | 📅 2026-09-07 - Open source NLog viewer for Windows
+* [Logazmic](https://github.com/ihtfw/Logazmic) ⭐ 63 | 🐛 5 | 🌐 C# | 📅 2026-09-07 - Open source NLog viewer for Windows
 * [Rollbar.NET](https://github.com/rollbar/Rollbar.NET) ⭐ 63 | 🐛 14 | 🌐 C# | 📅 2026-10-18 - Simplifies real-time remote error monitoring while using Rollbar.com. Open-source Rollbar Notifier SDK for any .NET-based technology stack. The SDK that can be used in any application built on the following .NET versions: .NET Core 2.0+, .NET Standard 2.0+, .NET Full Framework 4.5.1+, Mono, Xamarin, and, in general, any implementation of the .NET Standard 2.0+. It simplifies building data payloads based on exception data, tracing data, informational messages, and telemetry data and sends the payloads to the Rollbar API for remote monitoring and analysis of the hosting application's behavior. **\[Connects to Proprietary Service]** **\[Free Tier]**
 * [ELMAH](https://elmah.github.io/) - Official ELMAH site
 * [Log4Net](https://logging.apache.org/log4net/) - The Apache log4net library is a tool to help the programmer output log statements to a variety of output targets
@@ -697,9 +697,9 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Machine Learning and Data Science
 
-* [ML.NET](https://github.com/dotnet/machinelearning) ⭐ 9,362 | 🐛 594 | 🌐 C# | 📅 2026-11-27 - Cross-platform open-source machine learning framework which makes machine learning accessible to .NET developers.
+* [ML.NET](https://github.com/dotnet/machinelearning) ⭐ 9,363 | 🐛 594 | 🌐 C# | 📅 2026-11-27 - Cross-platform open-source machine learning framework which makes machine learning accessible to .NET developers.
 * [GeneticSharp](https://github.com/giacomelli/GeneticSharp) ⭐ 1,375 | 🐛 12 | 🌐 C# | 📅 2025-11-13 - Multi-platform genetic algorithm library for .NET Core and .NET Framework. The library has several implementations of GA operators, like: selection, crossover, mutation, reinsertion and termination.
-* [F# Data](https://github.com/fsprojects/FSharp.Data) ⭐ 875 | 🐛 13 | 🌐 F# | 📅 2026-11-08 - F# type providers for accessing XML, JSON, CSV and HTML files (based on sample documents) and for accessing WorldBank data
+* [F# Data](https://github.com/fsprojects/FSharp.Data) ⭐ 876 | 🐛 13 | 🌐 F# | 📅 2026-11-08 - F# type providers for accessing XML, JSON, CSV and HTML files (based on sample documents) and for accessing WorldBank data
 * [Catalyst](https://github.com/curiosity-ai/catalyst) ⭐ 864 | 🐛 53 | 🌐 C# | 📅 2026-10-08 Cross-platform Natural Language Processing (NLP) library inspired by spaCy, with pre-trained models, out-of-the box support for training word and document embeddings, and flexible entity recognition models. Part of the [SciSharp Stack](https://scisharp.github.io/SciSharp/)
 * [OpenGA.Net](https://github.com/asarnaout/OpenGeneticAlgorithm.NET) ⭐ 54 | 🐛 1 | 🌐 C# | 📅 2026-02-14 - Genetic algorithm .NET library for solving optimization problems, featuring extensible operators and adaptive strategy selection.
 * [Infer.NET](https://dotnet.github.io/infer/) - A framework for running Bayesian inference in graphical models. It can also be used for probabilistic programming.
@@ -708,22 +708,22 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Markdown Processors
 
-* [markdig](https://github.com/lunet-io/markdig) ⭐ 5,361 | 🐛 112 | 🌐 C# | 📅 2026-11-23 - A fast, powerful, CommonMark compliant, extensible Markdown processor for .NET.
+* [markdig](https://github.com/lunet-io/markdig) ⭐ 5,362 | 🐛 112 | 🌐 C# | 📅 2026-11-23 - A fast, powerful, CommonMark compliant, extensible Markdown processor for .NET.
 * [F# Formatting](https://fsprojects.github.io/FSharp.Formatting/) - Tools for documenting F# and C# projects.  The library contains extensible Markdown parser as a core component.
 
 ## Mail
 
-* [MailKit](https://github.com/jstedfast/MailKit) ⭐ 6,881 | 🐛 10 | 🌐 C# | 📅 2026-11-27 - A complete cross-platform mail stack including IMAP, POP3, SMTP, authentication and more. Built on top of MimeKit.
-* [MimeKit](https://github.com/jstedfast/MimeKit) ⭐ 2,015 | 🐛 10 | 🌐 C# | 📅 2026-11-27 - A cross-platform .NET MIME creation and parser library with support for S/MIME, PGP, TNEF and Unix mbox spools.
+* [MailKit](https://github.com/jstedfast/MailKit) ⭐ 6,880 | 🐛 10 | 🌐 C# | 📅 2026-11-27 - A complete cross-platform mail stack including IMAP, POP3, SMTP, authentication and more. Built on top of MimeKit.
+* [MimeKit](https://github.com/jstedfast/MimeKit) ⭐ 2,015 | 🐛 9 | 🌐 C# | 📅 2026-11-29 - A cross-platform .NET MIME creation and parser library with support for S/MIME, PGP, TNEF and Unix mbox spools.
 * [PreMailer.Net](https://github.com/milkshakesoftware/PreMailer.Net) ⭐ 690 | 🐛 15 | 🌐 C# | 📅 2026-11-25 - C# library that moves your stylesheets to inline style attributes, for maximum compatibility with e-mail clients.
 * [StrongGrid](https://github.com/Jericho/StrongGrid) ⭐ 196 | 🐛 10 | 🌐 C# | 📅 2026-11-22 - Client for SendGrid's v3 API. Not only allows you to send emails, but also allows you to bulk import contacts, manage lists and segments, create custom fields for your lists, etc. Also includes a parser for SendGrid Webhooks.
-* [MailKitSimplified](https://github.com/danzuep/MailKitSimplified) ⭐ 98 | 🐛 0 | 🌐 C# | 📅 2026-11-28 - A fully-featured fluent wrapper for MailKit that makes sending *and receiving* emails as simple as possible.
+* [MailKitSimplified](https://github.com/danzuep/MailKitSimplified) ⭐ 98 | 🐛 0 | 🌐 C# | 📅 2026-11-29 - A fully-featured fluent wrapper for MailKit that makes sending *and receiving* emails as simple as possible.
 
 ## Mathematics
 
-* [Microsoft Automatic Graph Layout](https://github.com/Microsoft/automatic-graph-layout) ⭐ 1,501 | 🐛 136 | 🌐 C# | 📅 2026-10-27 - A set of tools for graph layout and viewing.
-* [AngouriMath](https://github.com/asc-community/AngouriMath) ⭐ 832 | 🐛 112 | 🌐 C# | 📅 2026-11-28 - An open-source symbolic/computer algebra library, made primarily for C# and F#. It covers a range of features and might be considered as an alternative to SymPy in .NET.
-* [WPF-Math](https://github.com/ForNeVeR/wpf-math) ⭐ 719 | 🐛 98 | 🌐 C# | 📅 2026-11-23 - a .NET library for rendering mathematical formulae using the LaTeX typesetting style, for the WPF framework
+* [Microsoft Automatic Graph Layout](https://github.com/Microsoft/automatic-graph-layout) ⭐ 1,502 | 🐛 136 | 🌐 C# | 📅 2026-10-27 - A set of tools for graph layout and viewing.
+* [AngouriMath](https://github.com/asc-community/AngouriMath) ⭐ 832 | 🐛 108 | 🌐 C# | 📅 2026-11-29 - An open-source symbolic/computer algebra library, made primarily for C# and F#. It covers a range of features and might be considered as an alternative to SymPy in .NET.
+* [WPF-Math](https://github.com/ForNeVeR/wpf-math) ⭐ 720 | 🐛 98 | 🌐 C# | 📅 2026-11-23 - a .NET library for rendering mathematical formulae using the LaTeX typesetting style, for the WPF framework
 * [GeometRi](https://github.com/RiSearcher/GeometRi.CSharp) ⭐ 251 | 🐛 0 | 🌐 C# | 📅 2026-03-19 - Simple and lightweight computational geometry library for .Net
 * [MKL.NET](https://github.com/AnthonyLloyd/MKL.NET) ⭐ 182 | 🐛 4 | 🌐 C# | 📅 2026-09-14 - A simple cross platform .NET API for Intel MKL.
 * [Rationals](https://github.com/tompazourek/Rationals) ⭐ 91 | 🐛 12 | 🌐 C# | 📅 2026-05-05 - Implementation of rational number arithmetic for .NET with arbitrary precision.
@@ -736,8 +736,8 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 * [NAudio](https://github.com/naudio/NAudio) ⭐ 6,268 | 🐛 13 | 🌐 C# | 📅 2026-11-27 - Playback, decode and encode audio in a variety of file formats such as MP3, MP4, WAV, AIFF, Speex, etc.
 * [CSCore](https://github.com/filoe/cscore) ⭐ 2,366 | 🐛 103 | 🌐 C# | 📅 2026-09-17 - An advanced audio library, supporting playback/recording, decoding/encoding and processing of audio data in realtime (effects, visualizations, ...).
-* [LibVLCSharp](https://github.com/videolan/libvlcsharp) ⭐ 1,832 | 🐛 1 | 🌐 C# | 📅 2026-11-03 - Xamarin bindings for libvlc, the multimedia framework powering the VLC applications made by VideoLAN.
-* [TagLib#](https://github.com/mono/taglib-sharp) ⭐ 1,471 | 🐛 153 | 🌐 C# | 📅 2025-05-31 - TagLib# (aka taglib-sharp) is a library for reading and writing
+* [LibVLCSharp](https://github.com/videolan/libvlcsharp) ⭐ 1,834 | 🐛 1 | 🌐 C# | 📅 2026-11-03 - Xamarin bindings for libvlc, the multimedia framework powering the VLC applications made by VideoLAN.
+* [TagLib#](https://github.com/mono/taglib-sharp) ⭐ 1,471 | 🐛 154 | 🌐 C# | 📅 2025-05-31 - TagLib# (aka taglib-sharp) is a library for reading and writing
   metadata in media files, including video, audio, and photo formats
 * [Xabe.FFmpeg](https://github.com/tomaszzmuda/Xabe.FFmpeg) ⭐ 783 | 🐛 45 | 🌐 C# | 📅 2026-09-25 - .NET Standard wrapper for FFmpeg. It allows to process media without know how FFmpeg works, and can be used to pass customized arguments to FFmpeg from C# application. **\[$]**
 * [Sonora](https://github.com/ImAxel0/Sonora) ⭐ 16 | 🐛 0 | 🌐 C# | 📅 2025-04-08 - .NET Audio Framework for audio and MIDI playback, editing, and plugin integration.
@@ -755,12 +755,12 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Misc
 
-* [Polly](https://github.com/App-vNext/Polly) ⭐ 14,256 | 🐛 7 | 🌐 C# | 📅 2026-11-27 - Express transient-exception-handling and resilience policies such as Retry, Wait-and-Retry, Circuit Breaker, and Bulkhead Isolation in a fluent manner. Fully thread-safe and full async support.  (4.0 / 4.5 / .NET Core / .NET Standard / Xamarin).
-* [Humanizer](https://github.com/Humanizr/Humanizer) ⭐ 10,011 | 🐛 23 | 🌐 C# | 📅 2026-11-27 - Humanizer meets all your .NET needs for manipulating and displaying strings, enums, dates, times, timespans, numbers and quantities
+* [Polly](https://github.com/App-vNext/Polly) ⭐ 14,259 | 🐛 7 | 🌐 C# | 📅 2026-11-27 - Express transient-exception-handling and resilience policies such as Retry, Wait-and-Retry, Circuit Breaker, and Bulkhead Isolation in a fluent manner. Fully thread-safe and full async support.  (4.0 / 4.5 / .NET Core / .NET Standard / Xamarin).
+* [Humanizer](https://github.com/Humanizr/Humanizer) ⭐ 10,013 | 🐛 23 | 🌐 C# | 📅 2026-11-27 - Humanizer meets all your .NET needs for manipulating and displaying strings, enums, dates, times, timespans, numbers and quantities
 * [FluentValidation](https://github.com/FluentValidation/FluentValidation) ⭐ 9,778 | 🐛 3 | 🌐 C# | 📅 2026-11-13 - A small validation library for .NET that uses a fluent interface and lambda expressions for building validation rules.
-* [CsvHelper](https://github.com/JoshClose/CsvHelper) ⭐ 5,224 | 🐛 353 | 🌐 C# | 📅 2026-11-28 - Library to help reading and writing CSV files <https://github.com/JoshClose/CsvHelper> ⭐ 5,224 | 🐛 353 | 🌐 C# | 📅 2026-11-28
+* [CsvHelper](https://github.com/JoshClose/CsvHelper) ⭐ 5,224 | 🐛 353 | 🌐 C# | 📅 2026-11-29 - Library to help reading and writing CSV files <https://github.com/JoshClose/CsvHelper> ⭐ 5,224 | 🐛 353 | 🌐 C# | 📅 2026-11-29
 * [Coravel](https://github.com/jamesmh/coravel) ⭐ 4,285 | 🐛 87 | 🌐 C# | 📅 2025-07-20 Near-zero config .NET Core library that makes Task Scheduling, Caching, Queuing, Mailing, Event Broadcasting (and more) a breeze!
-* [YoutubeExplode](https://github.com/Tyrrrz/YoutubeExplode) ⭐ 3,763 | 🐛 7 | 🌐 C# | 📅 2026-11-28 - Ultimate library for extracting metadata and downloading Youtube videos and playlists.
+* [YoutubeExplode](https://github.com/Tyrrrz/YoutubeExplode) ⭐ 3,766 | 🐛 8 | 🌐 C# | 📅 2026-11-28 - Ultimate library for extracting metadata and downloading Youtube videos and playlists.
 * [ComputeSharp](https://github.com/Sergio0694/ComputeSharp) ⭐ 3,190 | 🐛 44 | 🌐 C# | 📅 2026-09-18 - A a .NET library to run C# code in parallel on the GPU through DX12, D2D1, and dynamically generated HLSL compute and pixel shaders.
 * [Enums.NET](https://github.com/TylerBrinkley/Enums.NET) ⭐ 1,832 | 🐛 3 | 🌐 C# | 📅 2025-10-05 - Enums.NET is a high-performance type-safe .NET enum utility library
 * [ILGPU](https://github.com/m4rs-mt/ILGPU) ⭐ 1,768 | 🐛 92 | 🌐 C# | 📅 2026-11-25 - A JIT (just-in-time) compiler for high-performance GPU programs written in .Net-based languages.
@@ -792,9 +792,9 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## MVVM
 
-* [ReactiveUI](https://github.com/reactiveui/reactiveui/) ⭐ 8,560 | 🐛 2 | 🌐 C# | 📅 2026-11-28 - An MVVM framework for .NET that integrates the Reactive Extensions (Rx) framework, enabling developers to build elegant, testable applications using WPF, Windows Store Apps, WP8 or Xamarin.
+* [ReactiveUI](https://github.com/reactiveui/reactiveui/) ⭐ 8,560 | 🐛 3 | 🌐 C# | 📅 2026-11-30 - An MVVM framework for .NET that integrates the Reactive Extensions (Rx) framework, enabling developers to build elegant, testable applications using WPF, Windows Store Apps, WP8 or Xamarin.
 * [Prism](https://github.com/PrismLibrary/Prism) ⭐ 6,874 | 🐛 9 | 🌐 C# | 📅 2026-11-14 - A cross-platform desktop and mobile MVVM development framework.
-* [Community Toolkit](https://github.com/CommunityToolkit) - Collection of control & helper libraries and samples for various .NET technologies. Contains modern MVVM library, supported by Microsoft. Includes [Windows Community Toolkit](https://github.com/CommunityToolkit/WindowsCommunityToolkit) ⚠️ Archived, [MAUI Community Toolkit](https://github.com/CommunityToolkit/Maui) ⭐ 2,710 | 🐛 159 | 🌐 C# | 📅 2026-11-28, and [Dotnet Community Toolkit](https://github.com/CommunityToolkit/dotnet) ⭐ 3,773 | 🐛 219 | 🌐 C# | 📅 2026-03-25.
+* [Community Toolkit](https://github.com/CommunityToolkit) - Collection of control & helper libraries and samples for various .NET technologies. Contains modern MVVM library, supported by Microsoft. Includes [Windows Community Toolkit](https://github.com/CommunityToolkit/WindowsCommunityToolkit) ⚠️ Archived, [MAUI Community Toolkit](https://github.com/CommunityToolkit/Maui) ⭐ 2,709 | 🐛 161 | 🌐 C# | 📅 2026-11-29, and [Dotnet Community Toolkit](https://github.com/CommunityToolkit/dotnet) ⭐ 3,774 | 🐛 219 | 🌐 C# | 📅 2026-03-25.
 * [MVVMCross](https://github.com/MvvmCross/MvvmCross) ⭐ 3,921 | 🐛 193 | 🌐 C# | 📅 2026-11-24 - Cross-platform mvvm mobile development framework for WPF, Silverlight for WP7 and WP8, Mono for Android, MonoTouch for iOS, Windows Universal projects (WPA8.1 and Windows 8.1 Store apps). Makes extensive use of Portable Class Libraries (PCL) to provide maintainable cross platform C# native applications.
 * [Caliburn.Micro](https://github.com/Caliburn-Micro/Caliburn.Micro) ⭐ 2,866 | 🐛 110 | 🌐 C# | 📅 2026-10-16 - A small, yet powerful framework, designed for building applications across all XAML platforms. Its strong support for MV\* patterns will enable you to build your solution quickly, without the need to sacrifice code quality or testability.
 * [Stylet](https://github.com/canton7/stylet/) ⭐ 1,061 | 🐛 24 | 🌐 C# | 📅 2024-06-24 - Minimal MVVM framework inspired by Caliburn Micro, with good documentation, high test coverage, and its own IoC container
@@ -805,26 +805,26 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Networking
 
-* [NetCoreServer](https://github.com/chronoxor/NetCoreServer) ⭐ 3,129 | 🐛 182 | 🌐 C# | 📅 2026-11-12 - Ultra fast and low latency asynchronous socket server & client C# .NET Core library with support TCP, SSL, UDP, HTTP, HTTPS, WebSocket protocols and 10K connections problem solution (NETStandard).
+* [NetCoreServer](https://github.com/chronoxor/NetCoreServer) ⭐ 3,128 | 🐛 182 | 🌐 C# | 📅 2026-11-12 - Ultra fast and low latency asynchronous socket server & client C# .NET Core library with support TCP, SSL, UDP, HTTP, HTTPS, WebSocket protocols and 10K connections problem solution (NETStandard).
 * [SharpPcap](https://github.com/chmorgan/sharppcap) ⭐ 1,485 | 🐛 29 | 🌐 C# | 📅 2026-11-16 - Fully managed, cross platform (Windows, Mac, Linux) .NET library for capturing packets from live and file based devices.
 
 ## Object to object mapping
 
 * [AutoMapper](https://github.com/AutoMapper/AutoMapper) ⭐ 10,173 | 🐛 10 | 🌐 C# | 📅 2026-11-17 - A convention-based object-object mapper in .NET. <https://automapper.org>
 * [Mapster](https://github.com/MapsterMapper/Mapster) ⭐ 5,193 | 🐛 83 | 🌐 C# | 📅 2026-11-25 - A high performance object mapper in .net
-* [Mapperly](https://github.com/riok/mapperly) ⭐ 4,214 | 🐛 60 | 🌐 C# | 📅 2026-11-24 - A .NET source generator for generating object mappings. No runtime reflection.
+* [Mapperly](https://github.com/riok/mapperly) ⭐ 4,213 | 🐛 60 | 🌐 C# | 📅 2026-11-24 - A .NET source generator for generating object mappings. No runtime reflection.
 
 ## Office
 
-* [ClosedXML](https://github.com/ClosedXML/ClosedXML) ⭐ 5,762 | 🐛 490 | 🌐 C# | 📅 2026-10-21 - ClosedXML makes it easier for developers to create Excel 2007/2010 files
-* [Open XML SDK](https://github.com/officedev/open-xml-sdk) ⭐ 4,628 | 🐛 137 | 🌐 C# | 📅 2026-11-16 - The Open XML SDK provides open-source libraries for working with Open XML Documents (DOCX, XLSX, and PPTX).
+* [ClosedXML](https://github.com/ClosedXML/ClosedXML) ⭐ 5,763 | 🐛 491 | 🌐 C# | 📅 2026-10-21 - ClosedXML makes it easier for developers to create Excel 2007/2010 files
+* [Open XML SDK](https://github.com/officedev/open-xml-sdk) ⭐ 4,630 | 🐛 136 | 🌐 C# | 📅 2026-11-16 - The Open XML SDK provides open-source libraries for working with Open XML Documents (DOCX, XLSX, and PPTX).
 * [ExcelDataReader](https://github.com/ExcelDataReader/ExcelDataReader) ⭐ 4,434 | 🐛 18 | 🌐 C# | 📅 2026-11-28 - Lightweight and fast library written in C# for reading Microsoft Excel files (2.0-2007).
-* [EPPlus](https://github.com/EPPlusSoftware/EPPlus) ⭐ 2,044 | 🐛 110 | 🌐 C# | 📅 2026-11-27 - EPPlus is a .NET library that reads and writes Excel 2007/2010 files using the Open Office XML format (xlsx).
+* [EPPlus](https://github.com/EPPlusSoftware/EPPlus) ⭐ 2,043 | 🐛 110 | 🌐 C# | 📅 2026-11-27 - EPPlus is a .NET library that reads and writes Excel 2007/2010 files using the Open Office XML format (xlsx).
   **\[Source Available]** **\[Free Tier]**
 * [DocX](https://github.com/xceedsoftware/DocX) ⭐ 1,920 | 🐛 315 | 🌐 C# | 📅 2026-06-11 - DocX is a .NET library that allows developers to manipulate Word 2007/2010/2013 files, it does not require Microsoft Word or Office to be installed.
 * [ExcelDna](https://github.com/Excel-DNA/ExcelDna) ⭐ 1,509 | 🐛 168 | 🌐 C# | 📅 2026-11-23 - ExcelDna makes it easier to create and deploy Excel Add-Ins using C#, F# or VB .NET
 * [NetOffice](https://github.com/NetOfficeFw/NetOffice) ⭐ 769 | 🐛 59 | 🌐 C# | 📅 2026-10-17 - .NET wrapper assemblies for Microsoft Office applications.
-* [OfficeIMO](https://github.com/EvotecIt/OfficeIMO) ⭐ 750 | 🐛 27 | 🌐 C# | 📅 2026-11-28 - OfficeIMO makes it easier for developers to create/modify Word (docx) files without having Microsoft Word or Office installed
+* [OfficeIMO](https://github.com/EvotecIt/OfficeIMO) ⭐ 750 | 🐛 26 | 🌐 C# | 📅 2026-11-30 - OfficeIMO makes it easier for developers to create/modify Word (docx) files without having Microsoft Word or Office installed
 * [Toxy](https://github.com/nissl-lab/toxy) ⭐ 468 | 🐛 16 | 🌐 C# | 📅 2026-11-12 - .NET text extraction framework supports a few file formats
 * [ShapeCrawler](https://github.com/ShapeCrawler/ShapeCrawler) ⭐ 446 | 🐛 3 | 🌐 C# | 📅 2026-11-23 - A fluent API for the processing of PowerPoint presentations without Microsoft Office installed.
 * [NPOI](https://github.com/tonyqus/npoi) ⭐ 160 | 🐛 1 | 🌐 C# | 📅 2026-11-28 - This project is the .NET version of POI Java project at <https://poi.apache.org/>.
@@ -840,14 +840,14 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## ORM
 
-* [Dapper](https://github.com/DapperLib/Dapper) ⭐ 18,419 | 🐛 538 | 🌐 C# | 📅 2026-11-24 - A simple object mapper for .NET by [StackExchange](https://stackexchange.github.io/)
-* [Entity Framework Core](https://github.com/dotnet/efcore) ⭐ 14,827 | 🐛 2,368 | 🌐 C# | 📅 2026-11-28 - Object-relational mapper that enables .NET developers to work with relational data using domain-specific objects
-* [SqlSugar](https://github.com/DotNetNext/SqlSugar) ⭐ 5,842 | 🐛 29 | 🌐 C# | 📅 2026-11-09 - Another ORM library supports many RDBMS including MySql, SqlServer, Sqlite, Oracle, Postgresql -  **NOTE**: This is not affiliated with Microsoft or .NET
-* [ServiceStack.OrmLite](https://github.com/ServiceStack/ServiceStack/tree/main/ServiceStack.OrmLite) ⭐ 5,502 | 🐛 35 | 🌐 C# | 📅 2026-11-26 - Light, simple and fast convention-based POCO ORM **\[[Free for OSS](https://github.com/ServiceStack/ServiceStack/blob/master/license.txt) ⭐ 5,502 | 🐛 35 | 🌐 C# | 📅 2026-11-26]** **\[$]**
+* [Dapper](https://github.com/DapperLib/Dapper) ⭐ 18,418 | 🐛 538 | 🌐 C# | 📅 2026-11-24 - A simple object mapper for .NET by [StackExchange](https://stackexchange.github.io/)
+* [Entity Framework Core](https://github.com/dotnet/efcore) ⭐ 14,828 | 🐛 2,380 | 🌐 C# | 📅 2026-11-28 - Object-relational mapper that enables .NET developers to work with relational data using domain-specific objects
+* [SqlSugar](https://github.com/DotNetNext/SqlSugar) ⭐ 5,843 | 🐛 29 | 🌐 C# | 📅 2026-11-09 - Another ORM library supports many RDBMS including MySql, SqlServer, Sqlite, Oracle, Postgresql -  **NOTE**: This is not affiliated with Microsoft or .NET
+* [ServiceStack.OrmLite](https://github.com/ServiceStack/ServiceStack/tree/main/ServiceStack.OrmLite) ⭐ 5,503 | 🐛 35 | 🌐 C# | 📅 2026-11-26 - Light, simple and fast convention-based POCO ORM **\[[Free for OSS](https://github.com/ServiceStack/ServiceStack/blob/master/license.txt) ⭐ 5,503 | 🐛 35 | 🌐 C# | 📅 2026-11-26]** **\[$]**
 * [FreeSql](https:/github.com/dotnetcore/FreeSql) ⭐ 4,406 | 🐛 179 | 🌐 C# | 📅 2026-11-27 - a convenient ORM in dotnet, supports MySql, SqlServer, PostgreSQL, Oracle, Sqlite, Firebird, 达梦, 人大金仓, 神舟通用, 翰高 and Access. -  **NOTE**: This is not affiliated with Microsoft or .NET
 * [EFCore.BulkExtensions](https://github.com/borisdj/EFCore.BulkExtensions) ⭐ 3,998 | 🐛 117 | 🌐 C# | 📅 2026-11-25 - Entity Framework Core Bulk Extensions for super fast (BulkCopy) CRUD ops + SaveChanges on multiple DBs: SQL, PG, My, Lite.
-* [FluentMigrator](https://github.com/fluentmigrator/fluentmigrator) ⭐ 3,519 | 🐛 218 | 🌐 C# | 📅 2026-11-28 - Fluent Migrations framework for .net
-* [LINQ to DB](https://github.com/linq2db/linq2db) ⭐ 3,332 | 🐛 740 | 🌐 C# | 📅 2026-11-28 - The fastest LINQ database access library offering a simple, light, fast, and type-safe layer between your POCO objects and your database.
+* [FluentMigrator](https://github.com/fluentmigrator/fluentmigrator) ⭐ 3,520 | 🐛 219 | 🌐 C# | 📅 2026-11-28 - Fluent Migrations framework for .net
+* [LINQ to DB](https://github.com/linq2db/linq2db) ⭐ 3,332 | 🐛 757 | 🌐 C# | 📅 2026-11-30 - The fastest LINQ database access library offering a simple, light, fast, and type-safe layer between your POCO objects and your database.
 * [PetaPoco](https://github.com/CollaboratingPlatypus/PetaPoco) ⭐ 2,146 | 🐛 111 | 🌐 C# | 📅 2025-11-30 - A tiny ORM-ish thing for your POCOs
 * [RepoDb](https://github.com/mikependon/RepoDb) ⭐ 1,912 | 🐛 157 | 🌐 C# | 📅 2026-11-28 - A hybrid ORM library for .NET.
 * [EntityFramework.Exceptions](https://github.com/Giorgi/EntityFramework.Exceptions) ⭐ 1,739 | 🐛 1 | 🌐 C# | 📅 2026-11-20 - Use typed Exceptions for Entity Framework Core when your SQL query violates database constraints in SqlServer, MySql, PostgreSQL or SQLite
@@ -864,8 +864,8 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Package Management
 
-* [Paket](https://github.com/fsprojects/Paket) ⭐ 2,096 | 🐛 673 | 🌐 F# | 📅 2026-11-28 - A package dependency manager for .NET with support for NuGet packages and GitHub repositories. <https://fsprojects.github.io/Paket/>
-* [Sleet](https://github.com/emgarten/sleet/) ⭐ 417 | 🐛 18 | 🌐 C# | 📅 2026-11-28 - A NuGet v3 static feed generator with support for AWS S3 and Azure Storage
+* [Paket](https://github.com/fsprojects/Paket) ⭐ 2,096 | 🐛 674 | 🌐 F# | 📅 2026-11-28 - A package dependency manager for .NET with support for NuGet packages and GitHub repositories. <https://fsprojects.github.io/Paket/>
+* [Sleet](https://github.com/emgarten/sleet/) ⭐ 417 | 🐛 0 | 🌐 C# | 📅 2026-11-29 - A NuGet v3 static feed generator with support for AWS S3 and Azure Storage
 * [NuGet](https://www.nuget.org/) - The .NET package manager
 * [Cloudsmith](https://cloudsmith.com/nuget-feed/) - A fully managed package management SaaS, with support for NuGet, Npm, Docker and much more. **\[Free for Public/OSS]** **\[$]**
 * [MyGet](https://www.myget.org/) - Hosted Package Repository for NuGet, NPM, Bower and VSIX. Also provides CI as-a-Service. **\[$]**
@@ -889,7 +889,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Protocols
 
-* [SSH.NET](https://github.com/sshnet/SSH.NET) ⭐ 4,400 | 🐛 291 | 🌐 C# | 📅 2026-11-15 - A Secure Shell (SSH) library for .NET, optimized for parallelism. Provides SSH commands, SFTP/SCP uploads and downloads, and SOCKS4/SOCKS5/HTTP proxies.
+* [SSH.NET](https://github.com/sshnet/SSH.NET) ⭐ 4,400 | 🐛 288 | 🌐 C# | 📅 2026-11-29 - A Secure Shell (SSH) library for .NET, optimized for parallelism. Provides SSH commands, SFTP/SCP uploads and downloads, and SOCKS4/SOCKS5/HTTP proxies.
 * [FluentFTP](https://github.com/robinrodricks/FluentFTP) ⭐ 3,417 | 🐛 19 | 🌐 C# | 📅 2026-11-26 - An FTP and FTPS library for .NET, optimized for speed. Provides extensive FTP commands, file uploads/downloads and FTP proxies.
 * [DnsClient.NET](https://github.com/MichaCo/DnsClient.NET) ⭐ 880 | 🐛 23 | 🌐 C# | 📅 2026-11-01 - A simple yet very powerful and high performant open source library for the .NET Framework to do DNS lookups.
 * [SharpSnmpLib](https://docs.sharpsnmp.com/) - An open source SNMP implementation for .NET/Mono/Xamarin. Version 1, 2c, and 3 are supported.
@@ -906,18 +906,18 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 * [Hangfire](https://github.com/HangfireIO/Hangfire) ⭐ 10,160 | 🐛 950 | 🌐 C# | 📅 2026-10-30 - Incredibly easy way to perform fire-and-forget, delayed and recurring tasks inside ASP.NET applications
 * [MassTransit](https://github.com/MassTransit/MassTransit) ⭐ 7,813 | 🐛 1 | 🌐 C# | 📅 2026-10-21 - MassTransit is lean service bus implementation for building loosely coupled applications using the .NET Framework.
-* [CAP](https://github.com/dotnetcore/CAP) ⭐ 7,129 | 🐛 9 | 🌐 C# | 📅 2026-11-19 - An EventBus with local persistent message functionality for RabbitMQ or Kafka. -  **NOTE**: This is not affiliated with Microsoft or .NET
+* [CAP](https://github.com/dotnetcore/CAP) ⭐ 7,132 | 🐛 9 | 🌐 C# | 📅 2026-11-19 - An EventBus with local persistent message functionality for RabbitMQ or Kafka. -  **NOTE**: This is not affiliated with Microsoft or .NET
 * [NetMQ](https://github.com/zeromq/netmq) ⭐ 3,177 | 🐛 139 | 🌐 C# | 📅 2026-10-26 - NetMQ is 100% native C# port of ZeroMQ
-* [EasyNetQ](https://github.com/EasyNetQ/EasyNetQ) ⭐ 3,060 | 🐛 2 | 🌐 C# | 📅 2026-11-28 - An easy to use .NET API for RabbitMQ
+* [EasyNetQ](https://github.com/EasyNetQ/EasyNetQ) ⭐ 3,061 | 🐛 2 | 🌐 C# | 📅 2026-11-28 - An easy to use .NET API for RabbitMQ
 * [Rebus](https://github.com/rebus-org/Rebus) ⭐ 2,676 | 🐛 22 | 🌐 C# | 📅 2026-11-26 - Rebus is a lean service bus implementation for .NET, similar in nature to NServiceBus and MassTransit, only leaner
-* [Brighter](https://github.com/BrighterCommand/Brighter) ⭐ 2,494 | 🐛 113 | 🌐 C# | 📅 2026-11-25 - Command Dispatcher, Processor, and Distributed Task Queue <https://www.goparamore.io/>
-* [RabbitMQ.NET](https://github.com/rabbitmq/rabbitmq-dotnet-client) ⭐ 2,290 | 🐛 142 | 🌐 C# | 📅 2026-11-27 - Implementation of an AMQP client library for C#, and a binding exposing AMQP services via WCF
-* [NServiceBus](https://github.com/Particular/NServiceBus) ⭐ 2,168 | 🐛 293 | 🌐 C# | 📅 2026-11-27 - The most popular service bus for .NET
+* [Brighter](https://github.com/BrighterCommand/Brighter) ⭐ 2,494 | 🐛 116 | 🌐 C# | 📅 2026-11-29 - Command Dispatcher, Processor, and Distributed Task Queue <https://www.goparamore.io/>
+* [RabbitMQ.NET](https://github.com/rabbitmq/rabbitmq-dotnet-client) ⭐ 2,290 | 🐛 130 | 🌐 C# | 📅 2026-11-29 - Implementation of an AMQP client library for C#, and a binding exposing AMQP services via WCF
+* [NServiceBus](https://github.com/Particular/NServiceBus) ⭐ 2,168 | 🐛 291 | 🌐 C# | 📅 2026-11-30 - The most popular service bus for .NET
 * [Foundatio](https://github.com/FoundatioFx/Foundatio#queues) ⭐ 2,103 | 🐛 26 | 🌐 C# | 📅 2026-11-25 - A common interface with in-memory, Redis and Azure implementations.
 * [SlimMessageBus](https://github.com/zarusz/SlimMessageBus) ⭐ 658 | 🐛 45 | 🌐 C# | 📅 2026-11-26 - Lightweight message bus with transports for popular messaging systems (Kafka, Redis, Azure Service Bus, and others) and in-memory communication.
 * [Streamiz](https://github.com/LGouellec/streamiz) ⭐ 544 | 🐛 30 | 🌐 C# | 📅 2026-11-27 - a .NET Stream Processing Library for Apache Kafka.
 * [Warewolf ESB](https://github.com/Warewolf-ESB/Warewolf) ⭐ 281 | 🐛 11 | 🌐 C# | 📅 2026-11-05 - An easy to use service bus and microservices platform. Easily build applications and services in a visual IDE.
-* [Confluent's .NET Client](https://github.com/confluentinc/confluent-kafka-dotnet) ⭐ 278 | 🐛 480 | 🌐 C# | 📅 2026-11-26 - Confluent's .NET Client for Apache Kafka.
+* [Confluent's .NET Client](https://github.com/confluentinc/confluent-kafka-dotnet) ⭐ 279 | 🐛 480 | 🌐 C# | 📅 2026-11-26 - Confluent's .NET Client for Apache Kafka.
 * [AsyncMonolith](https://github.com/Timmoth/AsyncMonolith) ⭐ 92 | 🐛 10 | 🌐 C# | 📅 2026-11-20 - Facilitates simple asynchronous messaging in dotnet apps.
 * [Cap.Outbox](https://github.com/dex-it/dex-common/tree/main/src/Dex.Cap) ⭐ 14 | 🐛 11 | 🌐 C# | 📅 2026-10-09 - Implementation of the Outbox pattern and OnceExecutor service that guarantees idempotence: the operation will be performed once
 * [Silverback](https://silverback-messaging.net) - A simple but feature-rich message bus for .NET core (supports Kafka, RabbitMQ and MQTT).
@@ -925,7 +925,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 ## RPC
 
 * [gRPCurl](https://github.com/fullstorydev/grpcurl) ⭐ 12,893 | 🐛 121 | 🌐 Go | 📅 2026-11-19 - gRPCurl is a command-line tool that lets you interact with gRPC servers. It's basically curl for gRPC servers.
-* [gRPC UI](https://github.com/fullstorydev/grpcui) ⭐ 5,936 | 🐛 79 | 🌐 JavaScript | 📅 2026-11-19 - gRPC UI is a command-line tool that lets you interact with gRPC servers via a browser. It's sort of like Postman, but for gRPC APIs instead of REST.
+* [gRPC UI](https://github.com/fullstorydev/grpcui) ⭐ 5,935 | 🐛 79 | 🌐 JavaScript | 📅 2026-11-19 - gRPC UI is a command-line tool that lets you interact with gRPC servers via a browser. It's sort of like Postman, but for gRPC APIs instead of REST.
 * [gRPC](https://github.com/grpc/grpc-dotnet) ⭐ 4,485 | 🐛 186 | 🌐 C# | 📅 2026-10-31  An RPC library and framework for .NET Core. Read more about it on [Docs Microsoft](https://docs.microsoft.com/en-us/aspnet/core/grpc)
 
 ## Reactive Programming
@@ -935,29 +935,29 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Real-time Communications
 
-* [SIPSorcery](https://github.com/sipsorcery/sipsorcery) ⭐ 1,963 | 🐛 24 | 🌐 C# | 📅 2026-11-28 - A cross platform C# .NET library supporting SIP, VoIP and WebRTC.
+* [SIPSorcery](https://github.com/sipsorcery/sipsorcery) ⭐ 1,963 | 🐛 21 | 🌐 C# | 📅 2026-11-29 - A cross platform C# .NET library supporting SIP, VoIP and WebRTC.
 
 ## Regular Expression
 
 ## Scheduling
 
-* [QuartzNet](https://github.com/quartznet/quartznet) ⭐ 7,113 | 🐛 6 | 🌐 C# | 📅 2026-11-28 - Quartz Enterprise Scheduler .NET
+* [QuartzNet](https://github.com/quartznet/quartznet) ⭐ 7,113 | 🐛 8 | 🌐 C# | 📅 2026-11-28 - Quartz Enterprise Scheduler .NET
 * [Workflow Core](https://github.com/danielgerlag/workflow-core) ⭐ 5,941 | 🐛 133 | 🌐 C# | 📅 2026-11-17 - Lightweight embeddable workflow engine
-* [TickerQ](https://github.com/Arcenox-co/TickerQ) ⭐ 3,629 | 🐛 10 | 🌐 C# | 📅 2026-11-20 - Lightweight, high-performance, reflection-free job scheduler for .NET with EF Core, cron/time-based execution, custom locking, and retry support.
-* [DurableTask](https://github.com/Azure/durabletask) ⭐ 1,744 | 🐛 235 | 🌐 C# | 📅 2026-11-24 - This framework allows users to write long running persistent workflows in C# using the async/await capabilities.
+* [TickerQ](https://github.com/Arcenox-co/TickerQ) ⭐ 3,630 | 🐛 10 | 🌐 C# | 📅 2026-11-20 - Lightweight, high-performance, reflection-free job scheduler for .NET with EF Core, cron/time-based execution, custom locking, and retry support.
+* [DurableTask](https://github.com/Azure/durabletask) ⭐ 1,745 | 🐛 235 | 🌐 C# | 📅 2026-11-24 - This framework allows users to write long running persistent workflows in C# using the async/await capabilities.
 * [NCrontab](https://github.com/atifaziz/NCrontab) ⭐ 989 | 🐛 21 | 🌐 C# | 📅 2025-11-27 - Class library for parsing & formatting [crontab](http://crontab.org/) expressions as well as calculating occurrences of time based on a crontab schedule
 * [NCronJob](https://github.com/NCronJob-Dev/NCronJob) ⭐ 220 | 🐛 11 | 🌐 C# | 📅 2026-11-19 - A Job Scheduler sitting on top of IHostedService in dotnet.
-* [NaturalCron](https://github.com/hugoj0s3/NaturalCron) ⭐ 205 | 🐛 0 | 🌐 C# | 📅 2026-11-27 – Human-readable scheduling library for .NET using natural-language expressions.
+* [NaturalCron](https://github.com/hugoj0s3/NaturalCron) ⭐ 209 | 🐛 0 | 🌐 C# | 📅 2026-11-27 – Human-readable scheduling library for .NET using natural-language expressions.
 * [Occurify](https://github.com/Occurify/Occurify) ⭐ 79 | 🐛 10 | 🌐 C# | 📅 2026-09-05 - A powerful and intuitive .NET library for defining, filtering, transforming, and scheduling instant and period timelines.
 * [NCrontab.Scheduler](https://github.com/thomasgalliker/NCrontab.Scheduler) ⭐ 23 | 🐛 1 | 🌐 C# | 📅 2026-07-14 - Simple task scheduler library for scheduling NCrontab-based tasks
 * [Hangfire](https://github.com/HangfireIO) - An easy way to perform fire-and-forget, delayed and recurring tasks inside .NET apps
 
 ## SDK and API Clients
 
-* [Azure PowerShell](https://github.com/Azure/azure-powershell) ⭐ 4,816 | 🐛 1,588 | 🌐 C# | 📅 2026-11-27 - A set of PowerShell cmdlets for developers and administrators to develop, deploy and manage Microsoft Azure applications
+* [Azure PowerShell](https://github.com/Azure/azure-powershell) ⭐ 4,816 | 🐛 1,589 | 🌐 C# | 📅 2026-11-27 - A set of PowerShell cmdlets for developers and administrators to develop, deploy and manage Microsoft Azure applications
 * [Octokit.NET](https://github.com/octokit/octokit.net) ⭐ 2,861 | 🐛 37 | 🌐 C# | 📅 2026-09-14 - A GitHub API client library for .NET
 * [Dropbox.NET](https://github.com/dropbox/dropbox-sdk-dotnet) ⭐ 347 | 🐛 27 | 🌐 C# | 📅 2026-11-27 - Official .NET SDK for the Dropbox API
-* [AWS SDK](https://github.com/aws/aws-sdk-net) ⭐ 157 | 🐛 15 | 🌐 C# | 📅 2026-11-27 - The AWS SDK for .NET enables .NET developers to easily work with Amazon Web Services
+* [AWS SDK](https://github.com/aws/aws-sdk-net) ⭐ 157 | 🐛 15 | 🌐 C# | 📅 2026-11-29 - The AWS SDK for .NET enables .NET developers to easily work with Amazon Web Services
 * [Countly SDK for Windows](https://github.com/Countly/countly-sdk-windows/) ⭐ 26 | 🐛 4 | 🌐 C# | 📅 2026-11-27 - Windows SDK for Countly analytics and marketing platform for product and marketing managers
 * [Getty Images API SDK](https://github.com/gettyimages/gettyimages-api_dotnet) ⭐ 14 | 🐛 0 | 🌐 C# | 📅 2026-04-28 - SDK for the Getty Images and iStock APIs
 
@@ -975,9 +975,9 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Serialization
 
-* [Json.NET](https://github.com/JamesNK/Newtonsoft.Json) ⭐ 11,323 | 🐛 831 | 🌐 C# | 📅 2026-11-10 - Popular high-performance JSON framework for .NET
-* \[ServiceStack.Text]<https://github.com/ServiceStack/ServiceStack/tree/main/ServiceStack.Text> ⭐ 5,502 | 🐛 35 | 🌐 C# | 📅 2026-11-26) - JSON, JSV and CSV Text Serializers used in servicestack.net
-* [Protobuf.NET](https://github.com/protobuf-net/protobuf-net) ⭐ 4,976 | 🐛 546 | 🌐 C# | 📅 2026-11-27 - Protocol buffers is the name of the binary serialization format used by Google for much of their data communications
+* [Json.NET](https://github.com/JamesNK/Newtonsoft.Json) ⭐ 11,324 | 🐛 831 | 🌐 C# | 📅 2026-11-10 - Popular high-performance JSON framework for .NET
+* \[ServiceStack.Text]<https://github.com/ServiceStack/ServiceStack/tree/main/ServiceStack.Text> ⭐ 5,503 | 🐛 35 | 🌐 C# | 📅 2026-11-26) - JSON, JSV and CSV Text Serializers used in servicestack.net
+* [Protobuf.NET](https://github.com/protobuf-net/protobuf-net) ⭐ 4,977 | 🐛 546 | 🌐 C# | 📅 2026-11-27 - Protocol buffers is the name of the binary serialization format used by Google for much of their data communications
 * [Msgpack-Cli](https://github.com/msgpack/msgpack-cli) ⭐ 859 | 🐛 85 | 🌐 C# | 📅 2024-07-12 - MessagePack implementation for Common Language Infrastructure
 * [FlatSharp](https://github.com/jamescourtney/FlatSharp) ⭐ 573 | 🐛 16 | 🌐 C# | 📅 2026-06-27 - Fast, idiomatic FlatBuffers implementation. Use .fbs files or attributes.
 * [ObjectDumper.NET](https://github.com/thomasgalliker/ObjectDumper) ⭐ 425 | 🐛 13 | 🌐 C# | 📅 2026-11-17 - Serializes in-memory object to C# code.
@@ -1006,14 +1006,14 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Style Guide
 
-* [C# Async Guidance](https://github.com/davidfowl/AspNetCoreDiagnosticScenarios/blob/master/AsyncGuidance.md) ⭐ 8,505 | 🐛 27 | 🌐 C# | 📅 2024-05-28 - list of problematic asynchronous patterns for .NET Core with an explanation of how to solve those issues
+* [C# Async Guidance](https://github.com/davidfowl/AspNetCoreDiagnosticScenarios/blob/master/AsyncGuidance.md) ⭐ 8,506 | 🐛 27 | 🌐 C# | 📅 2024-05-28 - list of problematic asynchronous patterns for .NET Core with an explanation of how to solve those issues
 * [C# Style Guide](https://stackoverflow.com/questions/4678178/style-guide-for-c) - StackOverflow Q & A on style guides
 * [C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions) - Official MSDN C# code conventions
 
 ## Template Engine
 
 * [Scriban](https://github.com/lunet-io/scriban) ⭐ 4,002 | 🐛 2 | 🌐 C# | 📅 2026-11-22 - A fast, powerful, safe and lightweight text templating language and engine for .NET
-* [Fluid](https://github.com/sebastienros/fluid) ⭐ 1,799 | 🐛 1 | 🌐 C# | 📅 2026-11-27 - Fluid is an open-source .NET template engine based on the Liquid template language.
+* [Fluid](https://github.com/sebastienros/fluid) ⭐ 1,800 | 🐛 1 | 🌐 C# | 📅 2026-11-27 - Fluid is an open-source .NET template engine based on the Liquid template language.
 * [RazorLight](https://github.com/toddams/RazorLight) ⭐ 1,663 | 🐛 77 | 🌐 C# | 📅 2024-07-06 - Open source template engine based on Microsoft's Razor parsing engine supporting .NET Standard 2.0
 * [Handlebars.Net](https://github.com/Handlebars-Net/Handlebars.Net) ⭐ 1,469 | 🐛 14 | 🌐 C# | 📅 2026-11-26 - A real .NET Handlebars engine
 * [SmartFormat](https://github.com/axuno/SmartFormat) ⭐ 1,260 | 🐛 3 | 🌐 C# | 📅 2026-11-01 - A lightweight text templating library written in C# which can be a drop-in replacement for string.Format
@@ -1022,28 +1022,28 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Testing
 
-* [Bogus](https://github.com/bchavez/Bogus) ⭐ 9,751 | 🐛 99 | 🌐 C# | 📅 2025-12-22 - A simple and sane fake data generator for C#. Based on and ported from the famed faker.js.
+* [Bogus](https://github.com/bchavez/Bogus) ⭐ 9,752 | 🐛 99 | 🌐 C# | 📅 2025-12-22 - A simple and sane fake data generator for C#. Based on and ported from the famed faker.js.
 * [Moq](https://github.com/devlooped/moq) ⭐ 6,409 | 🐛 7 | 🌐 C# | 📅 2026-11-26 - The most popular and friendly mocking framework for .NET
 * [xUnit.net](https://github.com/xunit/xunit) ⭐ 4,618 | 🐛 15 | 🌐 C# | 📅 2026-11-25 - A free, open source, community-focused unit testing tool for the .NET Framework.
-* [Testcontainers](https://github.com/testcontainers/testcontainers-dotnet) ⭐ 4,378 | 🐛 45 | 🌐 C# | 📅 2026-11-27 - A library to support tests with throwaway instances of Docker containers for all compatible .NET Standard versions.
-* [Fluent Assertions](https://github.com/fluentassertions/fluentassertions) ⭐ 3,814 | 🐛 74 | 🌐 C# | 📅 2026-11-28 - A set of .NET extension methods that allow you to more naturally specify the expected outcome of a TDD or BDD-style test **\[Source Available]** **\[Free for OSS]**
+* [Testcontainers](https://github.com/testcontainers/testcontainers-dotnet) ⭐ 4,379 | 🐛 47 | 🌐 C# | 📅 2026-11-27 - A library to support tests with throwaway instances of Docker containers for all compatible .NET Standard versions.
+* [Fluent Assertions](https://github.com/fluentassertions/fluentassertions) ⭐ 3,814 | 🐛 75 | 🌐 C# | 📅 2026-11-29 - A set of .NET extension methods that allow you to more naturally specify the expected outcome of a TDD or BDD-style test **\[Source Available]** **\[Free for OSS]**
 * [AutoFixture](https://github.com/AutoFixture/AutoFixture) ⭐ 3,539 | 🐛 60 | 🌐 C# | 📅 2026-09-06 - AutoFixture is an open source framework for .NET designed to minimize the 'Arrange' phase of your unit tests
-* [Verify](https://github.com/VerifyTests/Verify) ⭐ 3,475 | 🐛 1 | 🌐 C# | 📅 2026-11-28 - Verification tool to enable simple approval of complex models and documents.
+* [Verify](https://github.com/VerifyTests/Verify) ⭐ 3,475 | 🐛 1 | 🌐 C# | 📅 2026-11-29 - Verification tool to enable simple approval of complex models and documents.
 * [Shouldly](https://github.com/shouldly/shouldly) ⭐ 3,427 | 🐛 79 | 🌐 C# | 📅 2026-11-23 - Shouldly is an assertion framework which focuses on giving great error messages when the assertion fails while being simple and terse.
-* [NUnit](https://github.com/nunit/nunit) ⭐ 2,634 | 🐛 269 | 🌐 C# | 📅 2026-11-28 - A unit-testing framework for all .NET languages
+* [NUnit](https://github.com/nunit/nunit) ⭐ 2,634 | 🐛 267 | 🌐 C# | 📅 2026-11-29 - A unit-testing framework for all .NET languages
 * [NBomber](https://github.com/PragmaticFlow/NBomber) ⭐ 2,245 | 🐛 181 | 🌐 CSS | 📅 2026-11-25 - Very simple load testing framework for Pull and Push scenarios. It's 100% written in F# and targeting .NET Core and full .NET Framework.
-* [Stryker.NET](https://github.com/stryker-mutator/stryker-net) ⭐ 2,149 | 🐛 233 | 🌐 C# | 📅 2026-11-27 - Mutation testing for .NET Core projects
+* [Stryker.NET](https://github.com/stryker-mutator/stryker-net) ⭐ 2,149 | 🐛 223 | 🌐 C# | 📅 2026-11-29 - Mutation testing for .NET Core projects
 * [FakeItEasy](https://github.com/FakeItEasy/FakeItEasy) ⭐ 1,847 | 🐛 4 | 🌐 C# | 📅 2026-11-14 - The easy mocking library for .NET <https://fakeiteasy.github.io>
-* [ArchUnitNET](https://github.com/TNG/ArchUnitNET) ⭐ 1,406 | 🐛 36 | 🌐 C# | 📅 2026-11-28 - Simple library for checking the architecture of C# code with a fluent API.
+* [ArchUnitNET](https://github.com/TNG/ArchUnitNET) ⭐ 1,408 | 🐛 36 | 🌐 C# | 📅 2026-11-29 - Simple library for checking the architecture of C# code with a fluent API.
 * [FsCheck](https://github.com/fscheck/FsCheck) ⭐ 1,259 | 🐛 11 | 🌐 F# | 📅 2026-10-21 - Random Testing for .NET.
 * [Compare-Net-Objects](https://github.com/GregFinzer/Compare-Net-Objects) ⭐ 1,144 | 🐛 2 | 🌐 C# | 📅 2025-07-17 - Perform a deep compare of any two .NET objects using reflection. Shows the differences between the two objects.
 * [Machine.Specifications](https://github.com/machine/machine.specifications) ⭐ 895 | 🐛 33 | 🌐 C# | 📅 2026-10-06 - Machine.Specifications (MSpec) is a context/specification framework that removes language noise and simplifies tests.
 * [Expecto](https://github.com/haf/expecto) ⭐ 742 | 🐛 56 | 🌐 F# | 📅 2026-11-16 - A smooth testing framework for F# with tests as values. Unit testing, property based testing, performance testing and stress testing.
 * [Canopy](https://github.com/lefthandedgoat/canopy) ⭐ 509 | 🐛 28 | 🌐 F# | 📅 2022-08-08 - Canopy is a free, open source F# web automation and testing framework
 * [Snapshooter](https://github.com/SwissLife-OSS/snapshooter) ⭐ 337 | 🐛 67 | 🌐 C# | 📅 2026-02-24 - A snapshot testing tool for .NET Core and .NET Framework
-* [CsCheck](https://github.com/AnthonyLloyd/CsCheck) ⭐ 284 | 🐛 1 | 🌐 C# | 📅 2026-11-25 - Random testing library for C#. Including concurrency, causal profiling, regression and performance testing.
+* [CsCheck](https://github.com/AnthonyLloyd/CsCheck) ⭐ 284 | 🐛 1 | 🌐 C# | 📅 2026-11-29 - Random testing library for C#. Including concurrency, causal profiling, regression and performance testing.
 * [ExpressionToCode](https://github.com/EamonNerbonne/ExpressionToCode) ⭐ 176 | 🐛 21 | 🌐 C# | 📅 2026-03-01 - Use plain C# syntax in assertions that include both the expression expression and subexpression values in the failure message.
-* [BDTest](https://github.com/thomhurst/BDTest/wiki) ⭐ 93 | 🐛 13 | 🌐 C# | 📅 2026-11-28 - A behaviour driven testing and reporting framework!
+* [BDTest](https://github.com/thomhurst/BDTest/wiki) ⭐ 93 | 🐛 13 | 🌐 C# | 📅 2026-11-29 - A behaviour driven testing and reporting framework!
 * [NotoriousTest](https://github.com/Notorious-Coding/Notorious-Test) ⭐ 15 | 🐛 0 | 🌐 C# | 📅 2026-11-04 - A lightweight .NET framework that makes integration tests fully isolated by orchestrating reusable infrastructures and environments, auto-resetting between tests. TestContainers and SQL Server built-in support. Based on XUnit.
 * [SecTester](https://github.com/NeuraLegion/sectester-net) ⚠️ Archived - SecTester is a new tool that integrates [Bright](https://brightsec.com/) enterprise-grade scan engine directly into your integration or e2e tests. **\[Proprietary]** **\[Free]**
 * [NCrunch](https://www.ncrunch.net/) - An automated continuous & concurrent testing tool for Visual Studio. **\[$]**
@@ -1053,36 +1053,36 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Tools
 
-* [ShareX](https://github.com/ShareX/ShareX) ⭐ 41,471 | 🐛 648 | 🌐 C# | 📅 2026-11-27 - ShareX is a free and open source program that lets you capture or record any area of your screen and share it with a single press of a key. It also allows uploading images, text or other types of files to over 80 supported destinations you can choose from.
-* [Another Redis Desktop Manager](https://github.com/qishibo/AnotherRedisDesktopManager) ⭐ 34,860 | 🐛 164 | 🌐 JavaScript | 📅 2026-11-28 - A faster, better and more stable redis desktop manager \[GUI client], compatible with Linux, Windows, Mac. What's more, it won't crash when loading massive keys.
+* [ShareX](https://github.com/ShareX/ShareX) ⭐ 41,498 | 🐛 653 | 🌐 C# | 📅 2026-11-30 - ShareX is a free and open source program that lets you capture or record any area of your screen and share it with a single press of a key. It also allows uploading images, text or other types of files to over 80 supported destinations you can choose from.
+* [Another Redis Desktop Manager](https://github.com/qishibo/AnotherRedisDesktopManager) ⭐ 34,858 | 🐛 165 | 🌐 JavaScript | 📅 2026-11-29 - A faster, better and more stable redis desktop manager \[GUI client], compatible with Linux, Windows, Mac. What's more, it won't crash when loading massive keys.
 * [YARP](https://github.com/microsoft/reverse-proxy) ⭐ 9,664 | 🐛 194 | 🌐 C# | 📅 2026-11-23 - YARP is a reverse proxy toolkit for building fast proxy servers in .NET using the infrastructure from ASP.NET and .NET.
-* [NETworkManager](https://github.com/BornToBeRoot/NETworkManager) ⭐ 9,005 | 🐛 32 | 🌐 C# | 📅 2026-11-28 - A powerful tool for managing networks and troubleshoot network problems!
-* [STranslate](https://github.com/ZGGSONG/STranslate) ⭐ 8,762 | 🐛 47 | 🌐 C# | 📅 2026-11-21 - STranslate is a ready-to-go translation ocr tool developed with WPF.
-* [Opserver](https://github.com/Opserver/Opserver) ⭐ 4,560 | 🐛 77 | 🌐 C# | 📅 2024-11-30 - Stack Exchange's Monitoring System
+* [NETworkManager](https://github.com/BornToBeRoot/NETworkManager) ⭐ 9,006 | 🐛 31 | 🌐 C# | 📅 2026-11-29 - A powerful tool for managing networks and troubleshoot network problems!
+* [STranslate](https://github.com/ZGGSONG/STranslate) ⭐ 8,771 | 🐛 48 | 🌐 C# | 📅 2026-11-21 - STranslate is a ready-to-go translation ocr tool developed with WPF.
+* [Opserver](https://github.com/Opserver/Opserver) ⭐ 4,559 | 🐛 77 | 🌐 C# | 📅 2024-11-30 - Stack Exchange's Monitoring System
 * [Papercut](https://github.com/ChangemakerStudios/Papercut-SMTP) ⭐ 3,344 | 🐛 3 | 🌐 C# | 📅 2026-11-26 - Papercut is an open source (.NET based) test email viewer that runs locally with a built-in SMTP server designed to receive and notify of test email messages.
-* [UnitsNet](https://github.com/angularsen/UnitsNet) ⭐ 2,967 | 🐛 32 | 🌐 C# | 📅 2026-11-13 - Makes life working with units of measurement just a little bit better.
+* [UnitsNet](https://github.com/angularsen/UnitsNet) ⭐ 2,968 | 🐛 31 | 🌐 C# | 📅 2026-11-29 - Makes life working with units of measurement just a little bit better.
 * [Open Live Writer](https://github.com/OpenLiveWriter/OpenLiveWriter) ⭐ 2,546 | 🐛 6 | 🌐 C# | 📅 2026-08-15 - Blog writer which integrated with WordPress, Blogger, et. al. Open Live Writer makes it easy to write, preview, and post to your blog.
-* [CSharpier](https://github.com/belav/csharpier) ⭐ 2,370 | 🐛 93 | 🌐 C# | 📅 2026-11-28 - An opinionated code formatter for c# that is based on the [Prettier](https://github.com/prettier/prettier) ⭐ 52,471 | 🐛 1,508 | 🌐 JavaScript | 📅 2026-11-27 printing process.
-* [Downloader](https://github.com/bezzad/Downloader) ⭐ 1,730 | 🐛 0 | 🌐 C# | 📅 2026-11-22 - Fast and reliable multipart downloader with asynchronous progress events for .NET applications.
+* [CSharpier](https://github.com/belav/csharpier) ⭐ 2,370 | 🐛 93 | 🌐 C# | 📅 2026-11-28 - An opinionated code formatter for c# that is based on the [Prettier](https://github.com/prettier/prettier) ⭐ 52,478 | 🐛 1,512 | 🌐 JavaScript | 📅 2026-11-27 printing process.
+* [Downloader](https://github.com/bezzad/Downloader) ⭐ 1,730 | 🐛 0 | 🌐 C# | 📅 2026-11-29 - Fast and reliable multipart downloader with asynchronous progress events for .NET applications.
 * [Fake JSON Server](https://github.com/ttu/dotnet-fake-json-server) ⭐ 409 | 🐛 10 | 🌐 C# | 📅 2026-08-22 - Fake REST API for prototyping or as a CRUD Back End. No need to define types, uses dynamic typing. Data is stored to a single JSON file. Has authentication, WebSocket notifications, async long running operations, random generation for errors/delays and experimental GraphQL support.
 * [FastCloner](https://github.com/lofcz/FastCloner) ⭐ 376 | 🐛 9 | 🌐 C# | 📅 2026-09-19 - Fast deep cloning library for .NET 8+. Zero-config, works out of the box.
 * [Mockaco](https://github.com/natenho/Mockaco/) ⭐ 352 | 🐛 36 | 🌐 C# | 📅 2025-11-26 - API mock server with fast setup, useful to simulate HTTP responses, leveraging ASP.NET Core features, built-in fake data generation and C# scripting engine powered by Roslyn scripting API.
 * [OctaneEngine](https://github.com/gregyjames/OctaneDownloader) ⭐ 283 | 🐛 0 | 🌐 C# | 📅 2026-11-20 - A high performance multipart downloader with many features such as pause/resume support, asynchronous progress, and throttling.
-* [BouncyHSM](https://github.com/harrison314/BouncyHsm) ⭐ 208 | 🐛 17 | 🌐 C# | 📅 2026-11-28 - A software simulator of HSM and smartcard simulator with HTML UI, REST API and PKCS#11 interface.
+* [BouncyHSM](https://github.com/harrison314/BouncyHsm) ⭐ 208 | 🐛 19 | 🌐 C# | 📅 2026-11-28 - A software simulator of HSM and smartcard simulator with HTML UI, REST API and PKCS#11 interface.
 * [Fiddler](https://www.telerik.com/fiddler) -  The free web debugging proxy for any browser, system or platform **\[Proprietary]** **\[$]** **\[Free Trial available]**
 * [CatLight](https://catlight.io) - Build status notifications for TFS/Jenkins/Travis/Appveyor. Cross-platform desktop app based on .NET Core and Electron. **\[Free version available]\[Proprietary]**
 * [JSON Formatter and Validator](https://elmah.io/tools/json-formatter/) - A blazing fast JSON formatter and validator that won't share JSON with a server.
 
 ## Trading
 
-* [Lean](https://github.com/QuantConnect/Lean) ⭐ 22,768 | 🐛 344 | 🌐 C# | 📅 2026-11-27 - Lean Engine is an open-source fully managed C# algorithmic trading engine built for desktop and cloud usage. <https://www.quantconnect.com/lean/>
-* [StockSharp](https://github.com/StockSharp/StockSharp) ⭐ 11,169 | 🐛 3 | 🌐 C# | 📅 2026-11-27 - Trading and algorithmic trading open source platform (stock markets, forex, bitcoins and options). <https://stocksharp.com>
+* [Lean](https://github.com/QuantConnect/Lean) ⭐ 22,787 | 🐛 346 | 🌐 C# | 📅 2026-11-27 - Lean Engine is an open-source fully managed C# algorithmic trading engine built for desktop and cloud usage. <https://www.quantconnect.com/lean/>
+* [StockSharp](https://github.com/StockSharp/StockSharp) ⭐ 11,174 | 🐛 1 | 🌐 C# | 📅 2026-11-29 - Trading and algorithmic trading open source platform (stock markets, forex, bitcoins and options). <https://stocksharp.com>
 
 ## UI Automation
 
-* [PuppeteerSharp](https://github.com/hardkoded/puppeteer-sharp) ⭐ 3,937 | 🐛 2 | 🌐 C# | 📅 2026-11-28 - Puppeteer Sharp is a .NET port of the official Node.JS Puppeteer API.
+* [PuppeteerSharp](https://github.com/hardkoded/puppeteer-sharp) ⭐ 3,936 | 🐛 2 | 🌐 C# | 📅 2026-11-28 - Puppeteer Sharp is a .NET port of the official Node.JS Puppeteer API.
 * [FlaUI](https://github.com/FlaUI/FlaUI) ⭐ 3,233 | 🐛 253 | 🌐 C# | 📅 2026-08-13 - FlaUI is a .NET library which helps with automated UI testing of Windows applications (Win32, WinForms, WPF, Store Apps, ...).
-* [Atata](https://github.com/atata-framework/atata) ⭐ 501 | 🐛 9 | 🌐 C# | 📅 2026-11-28 - Automated web testing full featured framework based on Selenium WebDriver.
+* [Atata](https://github.com/atata-framework/atata) ⭐ 501 | 🐛 9 | 🌐 C# | 📅 2026-11-29 - Automated web testing full featured framework based on Selenium WebDriver.
 * [PuppeteerSharp.Contrib](https://github.com/hlaueriksson/puppeteer-sharp-contrib) ⭐ 83 | 🐛 1 | 🌐 C# | 📅 2025-05-03 - Contributions to Puppeteer Sharp that provides a convenient way to write readable and robust browser tests.
 * [Managed Windows API](http://mwinapi.sourceforge.net/) - Introspect and automate third-party Windows / VC++ applications without needing its source code.
 
@@ -1090,7 +1090,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 * [VsVIM](https://github.com/VsVim/VsVim) ⭐ 3,772 | 🐛 335 | 🌐 C# | 📅 2026-09-07 - VIM in Visual Studio
 * [Roslynator](https://github.com/JosefPihrt/Roslynator) ⭐ 3,506 | 🐛 222 | 🌐 C# | 📅 2026-11-01 - A collection of 500+ analyzers, refactorings and fixes for C#, powered by Roslyn
-* [SonarSource.sonarlint-visualstudio](https://github.com/SonarSource/sonarlint-visualstudio) ⭐ 502 | 🐛 5 | 🌐 C# | 📅 2026-11-27 - SonarLint is a free, open source Visual Studio 2017, 2019 and 2022 extension that provides on-the-fly feedback to developers on new bugs and quality issues in C#, VB.NET, C/C++, TypeScript and JavaScript.
+* [SonarSource.sonarlint-visualstudio](https://github.com/SonarSource/sonarlint-visualstudio) ⭐ 502 | 🐛 5 | 🌐 C# | 📅 2026-11-29 - SonarLint is a free, open source Visual Studio 2017, 2019 and 2022 extension that provides on-the-fly feedback to developers on new bugs and quality issues in C#, VB.NET, C/C++, TypeScript and JavaScript.
 * [EFCore.Visualizer](https://marketplace.visualstudio.com/items?itemName=GiorgiDalakishvili.EFCoreVisualizer) - View Entity Framework Core query plan directly in Visual Studio.
 * [Resharper](https://www.jetbrains.com/resharper/) - Developer Productivity Tool for Visual Studio **\[$]**
 * [Productivity Power Tools](https://marketplace.visualstudio.com/items?itemName=VisualStudioPlatformTeam.ProductivityPowerTools) - A set of extensions to Visual Studio Professional (and above) which improves developer productivity.
@@ -1104,7 +1104,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Web Frameworks
 
-* [Giraffe](https://github.com/giraffe-fsharp/Giraffe) ⭐ 2,255 | 🐛 49 | 🌐 F# | 📅 2026-11-23 - Functional (F#) ASP.NET Core micro framework for building rich web applications
+* [Giraffe](https://github.com/giraffe-fsharp/Giraffe) ⭐ 2,256 | 🐛 49 | 🌐 F# | 📅 2026-11-23 - Functional (F#) ASP.NET Core micro framework for building rich web applications
 * [DotVVM](https://github.com/riganti/dotvvm) ⭐ 808 | 🐛 167 | 🌐 C# | 📅 2026-11-13 - MVVM framework for people who don't like to write JavaScript, with OWIN and ASP.NET Core support and a free extension for Visual Studio 2015 and 2017.
 * [Coalesce](https://github.com/IntelliTect/Coalesce/) ⭐ 81 | 🐛 31 | 🌐 C# | 📅 2026-11-26 - Coalesce is a framework for rapid-development of ASP.NET Core web applications.
 * [CodeBehind Framework](https://github.com/elanatframework/Code_behind) ⭐ 80 | 🐛 0 | 🌐 C# | 📅 2026-11-12 - Modern and powerful back-end framework under ASP.NET Core.
@@ -1127,11 +1127,11 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ## Windows Services
 
-* [Servy](https://github.com/aelassas/servy) ⭐ 2,117 | 🐛 3 | 🌐 C# | 📅 2026-11-28 - A tool to turn any app into a native Windows service with powerful configuration and management options (a modern alternative to NSSM and WinSW).
+* [Servy](https://github.com/aelassas/servy) ⭐ 2,120 | 🐛 4 | 🌐 C# | 📅 2026-11-29 - A tool to turn any app into a native Windows service with powerful configuration and management options (a modern alternative to NSSM and WinSW).
 
 ## WPF
 
-* [WPF](https://github.com/dotnet/wpf) ⭐ 7,764 | 🐛 1,698 | 🌐 C# | 📅 2026-11-28 - WPF is a .NET Core UI framework for building Windows desktop applications.
+* [WPF](https://github.com/dotnet/wpf) ⭐ 7,765 | 🐛 1,698 | 🌐 C# | 📅 2026-11-29 - WPF is a .NET Core UI framework for building Windows desktop applications.
 * [Extended WPF Toolkit™](https://github.com/xceedsoftware/wpftoolkit) ⭐ 4,173 | 🐛 785 | 🌐 C# | 📅 2026-06-11 - A rich collection of controls, components and utilities for creating WPF applications
 * [Data Grid Extensions](https://github.com/tom-englert/DataGridExtensions) ⭐ 916 | 🐛 7 | 🌐 C# | 📅 2026-11-02 - Modular extensions for the WPF DataGrid control, like filtering, additional column events, extended star-size column behavior, and more...
 * [DeftSharp.Windows.Input](https://github.com/Empiree/DeftSharp.Windows.Input) ⭐ 152 | 🐛 2 | 🌐 C# | 📅 2026-10-23 - Listen Global keyboard / mouse events. simple to use. for Windows UI applications (WPF, MAUI, Avalonia)
@@ -1155,9 +1155,9 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 # Other Lists
 
-* [Awesome .NET Core](https://github.com/thangchung/awesome-dotnet-core) ⭐ 21,468 | 🐛 235 | 🌐 C# | 📅 2026-02-27 - A collection of awesome .NET core libraries, tools, frameworks and software
-* [.NET Open Source Developer Projects](https://github.com/Microsoft/dotnet/blob/master/dotnet-developer-projects.md) ⭐ 15,127 | 🐛 271 | 🌐 HTML | 📅 2025-09-23 - This community maintained list showcases .NET open source projects that are useful for any aspect of the development process.
-* [awesome-ddd](https://github.com/heynickc/awesome-ddd) ⭐ 12,431 | 🐛 8 | 📅 2026-08-26 - A curated list of Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming resources
+* [Awesome .NET Core](https://github.com/thangchung/awesome-dotnet-core) ⭐ 21,469 | 🐛 235 | 🌐 C# | 📅 2026-02-27 - A collection of awesome .NET core libraries, tools, frameworks and software
+* [.NET Open Source Developer Projects](https://github.com/Microsoft/dotnet/blob/master/dotnet-developer-projects.md) ⭐ 15,128 | 🐛 271 | 🌐 HTML | 📅 2025-09-23 - This community maintained list showcases .NET open source projects that are useful for any aspect of the development process.
+* [awesome-ddd](https://github.com/heynickc/awesome-ddd) ⭐ 12,433 | 🐛 8 | 📅 2026-08-26 - A curated list of Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming resources
 * [Awesome Unity](https://github.com/RyanNielson/awesome-unity) ⚠️ Archived - A categorized community-driven collection of high-quality awesome Unity assets, projects, and resources.
 * [Awesome .NET Performance](https://github.com/adamsitnik/awesome-dot-net-performance) ⭐ 3,293 | 🐛 7 | 📅 2026-11-16 - A curated list of awesome .NET Performance books, courses, trainings, conference talks, blogs and most inspiring open source contributors.
 * [Awesome Microservices .NET Core](https://github.com/mjebrahimi/Awesome-Microservices-NetCore) ⭐ 3,096 | 🐛 8 | 📅 2024-10-31 - A collection of awesome training series, articles, videos, books, courses, sample projects, and tools for Microservices in .NET Core.
@@ -1180,4 +1180,4 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
